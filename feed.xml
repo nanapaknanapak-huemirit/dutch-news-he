@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="he">
+  <id>urn:dutch-news-he:feed</id>
+  <title>חדשות הולנד בעברית</title>
+  <subtitle>סיכום יומי של חדשות מהולנד: NOS, NPO ו-AT5</subtitle>
+  <updated>2026-12-05T10:18:23.041Z</updated>
+  <link rel="self" href="feed.xml"/>
+  <link rel="alternate" href="index.html"/>
+  <author><name>חדשות הולנד</name></author>
+  <generator uri="https://opencode.ai">dutch-news-he</generator>
+  <entry>
+    <title>נישואים בין שתי נשים מוכרים ביפן השמרנית: &#39;התפתחות חשובה&#39;</title>
+    <id>https://nos.nl/l/2642378</id>
+    <link rel="alternate" href="https://nos.nl/l/2642378"/>
+    <published>2026-12-05T10:17:19.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;ביפן הכירה בית משפט בנישואים שנערכו בחו&amp;quot;ל בין שתי נשים. זהו אירוע חסר תקדים, מכיוון שאנשים ביפן אינם יכולים להינשא למישהו מאותו מין. ההחלטה עשויה להיות להשלכות מרחיקות לכת על תיקים משפטיים עתידיים. לפני שמונה שנים נישאו הריי וטאנאבה-פרוספר היפנית ולשותפתה הצרפתייה קוראלי וטאנאבה-פרוספר בצרפת.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642378&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שדה התעופה ג&#39;ון וויין יקבל שם אחר, ולכן טראמפ משנה את שם היער לשם השחקן</title>
+    <id>https://nos.nl/l/2642375</id>
+    <link rel="alternate" href="https://nos.nl/l/2642375"/>
+    <published>2026-12-05T10:08:43.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;נשיא טראמפ שינה את שמו של יער ופסגת הר על שם כוכב הוליווד ג&amp;#39;ון ויין, מכיוון ששדה תעופה שנושא את שם השחקן מאבד את שמו. טראמפ הודיע על שינויי השמות בפארקים הלאומיים בצו נשיאותי. &amp;quot;אני משוגע על ג&amp;#39;ון ויין&amp;quot;, אמר טראמפ בהכרזתו על החלטתו. &amp;quot;אני לא הכרתי אותו, אף פעם לא פגשתי אותו, אבל אני משוגע עליו. הוא היה איש אמיתי.&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642375&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>היועץ המשפטי לממשלה לא יפתח בחקירה פלילית לגבי בעל בית הספר לנהיגה נלן</title>
+    <id>https://www.at5.nl/artikelen/241458/geen-strafrechtelijk-onderzoek-eigenaar-rijschool-nelen-amsterdam</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241458/geen-strafrechtelijk-onderzoek-eigenaar-rijschool-nelen-amsterdam"/>
+    <published>2026-12-05T09:58:25.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;בעל בית הספר לנהיגה מהצפון של הולנד, שבבעלותו בין היתר את בית הספר לנהיגה נלן באמסטרדם, לא יועמד לדין פלילי. כך הודיעה היום המשטרה. בימים האחרונים הוגשו נגד בית הספר לנהיגה מספר תלונות. תלונות חדשות לא יטופלו יותר, לדברי המשטרה. קודם לכן נודע כי בעל בית הספר לנהיגה, שפועל בין היתר באמסטרדם, נמצא על סף פשיטת רגל, ככל הנראה בעקבות ניהול פיננסי לקוי. רוב השיעורים הופסקו מאז.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241458/geen-strafrechtelijk-onderzoek-eigenaar-rijschool-nelen-amsterdam&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שוב תקלה גדולה של חשמל במערב</title>
+    <id>https://www.at5.nl/artikelen/241459/opnieuw-grote-stroomstoring-in-west</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241459/opnieuw-grote-stroomstoring-in-west"/>
+    <published>2026-12-05T09:27:09.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;בחלק גדול מהמזרח התעורר הבוקר בלא חשמל. מדובר בסביבה של בוס אן לאמרפלאין ואדמירל דה רויטרווג. הדיווחים הראשונים על הפסקת החשמל הגיעו ל-AT5 בסביבות השעה 10:00. לפי מנהל הרשת ליאנדר, כ-5000 בתים מושפעים. באתר מנהל הרשת מצוין שהתקלה עשויה להימשך עד השעה 12:30.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241459/opnieuw-grote-stroomstoring-in-west&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>כוכב בהאנה, אחד מהיהלומים הגדולים שנמצאו אי פעם, נשבר ומועמד למכירה פומבית</title>
+    <id>https://nos.nl/l/2642370</id>
+    <link rel="alternate" href="https://nos.nl/l/2642370"/>
+    <published>2026-12-05T09:16:19.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;אחד היהלומים הגדולים ביותר שנמצאו אי פעם יפוצל בקרוב וימכור במכירה פומבית. לשם כך, כוכב בוצואנה יוצא לסיור במקומות שונים ברחבי העולם. כוכב בוטסואנה במשקל 1098 קראט, באורך 73 מ&amp;quot;מ, רוחבו 52 מ&amp;quot;מ ועובי 27 מ&amp;quot;מ, גדול יותר מביצת תרנגולת. זה מציב אותו בין חמשת היהלומים הגדולים ביותר שנמצאו אי פעם. האבן נחפרה בשנת 2021 במכרה במדינה האפריקאית באותו שם.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642370&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>הסוחר זרק את הפתק הזוכה, אישה בריטית מקבלת בכל זאת 12 מיליון</title>
+    <id>https://nos.nl/l/2642363</id>
+    <link rel="alternate" href="https://nos.nl/l/2642363"/>
+    <published>2026-12-05T08:18:21.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;אישה בת 46 מוויילס קיבלה את זכיית הלוטו שלה בסך 14 מיליון אירו אף על פי כי חנות זרקה בטעות את הכרטיס המנצח שלה. אף שהיא כבר לא יכלה להגיש את הפתק, הלוטו הלאומי הבריטי הכיר בכך שקאת&amp;#39; מין זכתה. במשך לפחות 20 שנה מין משחקת באותם מספרים: 08, 10, 26, 30, 35 ו-42. אלו היו המספרים המנצחים ב-6 ביוני, ולכן אמה התקשרה אליה כדי לברך אותה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642363&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>טלפונים אינם מותרים בקונצרט ב-Ziggo Dome, איך מגרשים 17,550 מכשירים?</title>
+    <id>https://www.at5.nl/artikelen/241411/phoebe-bridgers-geen-telefoons-bij-concert-ziggo-dome-amsterdam</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241411/phoebe-bridgers-geen-telefoons-bij-concert-ziggo-dome-amsterdam"/>
+    <published>2026-12-05T08:00:00.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;זמרת-יוצרת אמריקאית פיובי ברידג&amp;#39;רס תופיע ביום שני הקרוב ב-Ziggo Dome. בקונצרטים שלה אין איסור על טלפונים ניידים ושעונים חכמים, אבל איך זה עובד בדיוק? אין טלפונים, לחיות את הרגע. זו הרעיון שמאחורי האיסור על טלפונים של האמנית האמריקאית. היא התקיימה כבר 26 קונצרטים מאז ספטמבר, בכל ההופעות נאסר שימוש בטלפון.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241411/phoebe-bridgers-geen-telefoons-bij-concert-ziggo-dome-amsterdam&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>גם אבטחה נוספת אינה פתרון להטרדה על ידי מבקשי מקלט בטה אפל</title>
+    <id>https://nos.nl/l/2642355</id>
+    <link rel="alternate" href="https://nos.nl/l/2642355"/>
+    <published>2026-12-05T07:13:26.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;היזמית אינה מֶנקה-טלקאמפ מהלכת בהיאחזות בחנות שלה בטר אפל, מנשפת. כבר שנים שיש לה חנות למוצרי חשמל לבנים, אבל יותר ויותר היא נתקלת בהטרדות. &amp;quot;הנה, תראו רק&amp;quot;, היא אומרת, תוך שהיא שולפת את הטלפון הנייד שלה. &amp;quot;בסוף השבוע האחרון מישהו מהמרכז לאירוח ניסה להיכנס לאוטובוס העסקי שלנו. הוא לא הצליח, אבל ידית הדלת נשברה. המצלמה מאחורי המבנה שלנו צילמה הכל.&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642355&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>לארמנים מנגורנו-קרבאך, ארץ הלידה משתנה לאזרבייג&#39;ן</title>
+    <id>https://nos.nl/l/2642352</id>
+    <link rel="alternate" href="https://nos.nl/l/2642352"/>
+    <published>2026-12-05T07:06:45.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;לארמנים מנגורנו-קרבאך כבר לא מצוין ארמניה כארץ לידה בדרכונם, אלא אזרבייג&amp;#39;ן. החלטה שהממשל הארמני מקבל כדי שיוכל לסיים את משא ומתן השלום עם שכנתו אזרבייג&amp;#39;ן. בתוך המדינה זה גורם להתנגדות: אלפי אנשים מנגורנו-קרבאך משתפים תמונות עם ההאשטאג &amp;quot;אני לא נולדתי באזרבייג&amp;#39;ן&amp;quot;. נארה סימוןיאן (35) העלתה גם היא תמונה כזו.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642352&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>תקיפה על מכרות נחושת וזהב בפקיסטן, &#39;עשרות אנשים הוחזקו כבני ערובה&#39;</title>
+    <id>https://nos.nl/l/2642351</id>
+    <link rel="alternate" href="https://nos.nl/l/2642351"/>
+    <published>2026-12-05T06:44:01.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;קבוצה חמושה תקפה מכרה נחושת וזהב במחוז בלוצ&amp;#39;יסטן שבדרום-מערב פקיסטן. במסגר התקיפה נחטפו מספר אנשים, ביניהם ייתכן שיש אזרחים אוסטרלים ודרום אפריקאים. לפי משרד החוץ האוסטרלי, מדובר בקבוצה של כשלושים פועלי מכרה שחטופים במכרה של חברת ברריק מיינינג הקנדית. החברה גם אישרה את התקיפה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642351&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שירות השכמה 05/12: ערב מתנות • פלייאוף נשים כתומות: הולנד - סלובניה</title>
+    <id>https://nos.nl/l/2642350</id>
+    <link rel="alternate" href="https://nos.nl/l/2642350"/>
+    <published>2026-12-05T06:37:17.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;בוקר טוב! סינטרקלס יעבור הערב עם פיטניו לדלתות כדי לחלק מתנות במהלך ערב המתנות. בליגת העל הולנדית מתקיים המשחק המרכזי בין AZ ל-PSV. תחילה מזג האוויר: רובו מעונן ואפור, רק בדרום-מזרח ייתכן מאוחר יותר מעט שמש. יהיה 4 מעלות בצפון ו-6 עד 9 מעלות במרכז ובדרום. בימים הקרובים ימשיך להיות אפור עם סיכוי לערפל. במהלך היום יהיו 6 עד 8 מעלות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642350&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>חנינה פוסטומית לזמרת הג&#39;אז האמריקאית בילי הולידיי</title>
+    <id>https://nos.nl/l/2642349</id>
+    <link rel="alternate" href="https://nos.nl/l/2642349"/>
+    <published>2026-12-05T06:32:53.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;נשיא ארצות הברית טראמפ העניק חנינה לזמרת הג&amp;#39;אז בילי הולידיי כמעט 70 שנה לאחר מותה עבור הרשעת סמים משנת 1947. הולידיי קיבלה שנה ויום אחד בכלא משום שנתפסה עם הרואין. הולידיי נחשבת לאחת הזמרות הגדולות בהיסטוריה של ארצות הברית. הגרסאות שלה לשירים כמו I&amp;#39;ll be seeing you, Blue moon, Autumn in New York ו-Lady sings the blues עדיין נחשבות לקלאסיקות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642349&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>טעות בהערכה של ההגנה הייתה הסיבה לשריפה הגדולה ב-&#39;ט הארדה</title>
+    <id>https://nos.nl/l/2642348</id>
+    <link rel="alternate" href="https://nos.nl/l/2642348"/>
+    <published>2026-12-05T06:11:14.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;שריפת הטבע הגדולה ב-&amp;#39;ט הארדה באפריל הייתה יכולה להימנע אם ההגנה הייתה מעריכה את תרגיל המינונים כמסוכן באש. במקרה כזה התרגיל היה צריך להיות מבוטל, כך עולה מחקירה של Omroep Gelderland. האש התפשטה במהלך תרגיל במחנה הירי ארטילריה (ASK) ב-&amp;#39;ט הארדה, שטח אימונים וירי צבאי בצפון הוולווה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642348&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>נמצאו חומרי נפץ בבית בבולסווארד, התושבים הסמוכים יצאו מבתיהם במשך מספר שעות</title>
+    <id>https://nos.nl/l/2642347</id>
+    <link rel="alternate" href="https://nos.nl/l/2642347"/>
+    <published>2026-12-05T06:10:42.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;במרכז בולסווארד מצאה המשטרה אתמול בצהריים חומרי נפץ כבדים בבית מגורים. האזור נסגר וכמה תושבים נאלצו לעזוב את בתיהם במשך שעות. שוטרים נכנסו לבית לאחר שקיבלו טיפ על כך שישנם זיקוקי דינור כבדים. דובר המשטרה אמר בסיום החיפוש ל-Omrop Fryslân כי בסופו של דבר לא התגלה כי מדובר בזיקוקי דינור, אלא בחומר נפץ אחר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642347&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>פודקאסט היום: בעקבות רוצח שכיר בן 15</title>
+    <id>https://nos.nl/l/2642346</id>
+    <link rel="alternate" href="https://nos.nl/l/2642346"/>
+    <published>2026-12-05T06:00:01.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;ילדים צעירים, מגיל 12, שמגויסים לפשע כבד; זה מתרחש באירופה לעיתים קרובות יותר בשנים האחרונות. זה נקרא &amp;#39;פשע לפי דרישה&amp;#39; או &amp;#39;אלימות כשירות&amp;#39; וזה גם קורה בהולנד. עורך החדשות של ניוזאוור, פליפ לינסן, משחזר בפודקאסט הזה את סיפורו של ילד בן 15 משוודיה, שנסע להולנד כדי לרצוח עבריין כבד, המוכר מ&amp;#39;קונטיינרי העינויים&amp;#39;.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642346&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מלקוח בכלא לבלוגר: 10 שנים לאחר הרצח של מרטין קוק</title>
+    <id>https://www.at5.nl/artikelen/241413/van-bajesklant-tot-blogger-10-jaar-na-de-moord-op-martin-kok</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241413/van-bajesklant-tot-blogger-10-jaar-na-de-moord-op-martin-kok"/>
+    <published>2026-12-05T06:00:00.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;החודש מציין 10 שנים מאז שמרטין קוק נרצח במועדון המין בוקאצ&amp;#39;יו בלארן. קוק, הידוע גם כ&amp;#39;הגמגם&amp;#39;, הורשע במעורבות במותם של שני גברים. מהכלא, הוא פתח בלוג פשע בשם Vlinderscrime. עם הסקופים והפרסומים הפרובוקטיביים שלו, הוא משך תשומת לב רבה, אך בסופו של דבר שילם על כך את המחיר הגבוה ביותר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241413/van-bajesklant-tot-blogger-10-jaar-na-de-moord-op-martin-kok&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>טראמפ ממנה את מייק וולץ, שהוסיף עיתונאי לצ&#39;אט סודי, לראש מחלקת העיתונות</title>
+    <id>https://nos.nl/l/2642343</id>
+    <link rel="alternate" href="https://nos.nl/l/2642343"/>
+    <published>2026-12-05T04:51:32.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;מייק וולטז יהיה ראש מערך התקשורת החדש של הבית הלבן, כך הודיע הנשיא האמריקני טראמפ הבוקר. העובדה שהוא יהפוך לדובר החדש של ממשלת ארצות הברית היא בחירה בולטת מכיוון שבתפקיד קודם הוסיף וולטז עיתונאי לשיחת קבוצתית שבה נדונו תוכניות צבאיות סודיות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642343&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>26 הרוגים באש שבה היו נהגים כלואים במנהרה סינית</title>
+    <id>https://nos.nl/l/2642342</id>
+    <link rel="alternate" href="https://nos.nl/l/2642342"/>
+    <published>2026-12-05T03:06:08.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;בעקבות שריפה במנהרת תחבורה במחוז פוג&amp;#39;יאן שבדרום-מזרח סין, נהרגו 26 בני אדם. לפי סוכנות הידיעות AP, 22 הרוגים נמצאו במנהרה, וארבעה פצועים מתו בבית החולים. התאונה קרתה בסביבות חצות לפי השעה המקומית במנהרת ג&amp;#39;יקנג על הכביש המהיר ליד העיר נינגדה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642342&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>טייס ניצל לאחר התרסקות מטוס F-16 במצר הורמוז, יתכן שהמטוס הופל</title>
+    <id>https://nos.nl/l/2642341</id>
+    <link rel="alternate" href="https://nos.nl/l/2642341"/>
+    <published>2026-12-05T01:02:22.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;על חופי עומאן ניצל טייס אמריקאי לאחר שמטוס הקרב F-16 שבו טס התרסק. מקורות ברשת החדשות האמריקאית CNN אומרים שממצאים ראשוניים מראים שהמטוס הופל במפרץ הורמוז. הנשיא טראמפ אינו שולל שהמטוס הופל על ידי טיל. &amp;quot;יתכן שהמטוס נפגע, אך יתכן גם שהייתה בעיה טכנית במטוס&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642341&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מפיק השלגר הגרמני ראלף זיגל (Ein Bisschen Frieden) הלך לעולמו</title>
+    <id>https://nos.nl/l/2642340</id>
+    <link rel="alternate" href="https://nos.nl/l/2642340"/>
+    <published>2026-12-05T00:51:49.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;המפיק, כותב השירים והמוזיקאי הגרמני ראלף זיגל הלך לעולמו. כבר כמה שנים בריאותו הייתה רופפת והוא היה בן 81. זיגל היה ספק קבוע בז&amp;#39;אנר השלגר. מאז שנות ה-70 השתתף בעבודה על למעלה מ-2000 שירים, ביניהם Fiesta Mexicana של רקס גילו, Moskau של דשינגיס חאן והשיר המוכר ביותר שלו: Ein bißchen Frieden. עם השיר הזה זכתה הזמרת ניקול ב-1982 עבור גרמניה בתחרות האירוויזיון.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642340&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שוב נמצא קברם של 21 תינוקות בבית היתומים לשעבר במערב אירלנד</title>
+    <id>https://nos.nl/l/2642339</id>
+    <link rel="alternate" href="https://nos.nl/l/2642339"/>
+    <published>2026-12-05T00:07:45.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;בנמצא לשעבר של בית יתומים בכפר טואה שבמערב אירלנד נמצאו שרידי גופותיהם של עוד 21 תינוקות בארונות קבורה. זה קרה במנזר של נשות הדת הקתוליות של סיסרות בון סקור, שבו בין השנים 1925 ל-1961 התקבלו אימהות לא נשואות וילדיהן. הנשים שנכלאו בבתי היתומים חיו שם בתנאים מחפירים.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642339&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>23 בני אדם נהרגו לאחר שטביעת ספינת מהגרים מול חופי תוניסיה</title>
+    <id>https://nos.nl/l/2642338</id>
+    <link rel="alternate" href="https://nos.nl/l/2642338"/>
+    <published>2026-12-04T22:49:08.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;חוף תוניסיה, היום טבע סירה עם מהגרים. במספר זה נהרגו לפחות 23 אנשים מדרום סודאן-אפריקה. ביניהם ארבעה ילדים, אומר ראש ארגון זכויות אדם תוניסאי. חמש עשרה נוסעים ניצלו. עדיין מחפשים נפגעים אחרים. הסירה יצאה מעיירת חוף בקרבת מחדיה בתוניסיה כדי לחצות משם את הים התיכון לאירופה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642338&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מהדורת NOS Journaal · 23:45</title>
+    <id>https://npo.nl/start/afspelen/nos-journaal_107848</id>
+    <link rel="alternate" href="https://npo.nl/start/afspelen/nos-journaal_107848"/>
+    <published>2026-12-04T22:45:00.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NPO"/>
+    <summary type="html">&lt;p&gt;ביטקוין בהפסד כבד עקב חששות על ביטחון. יועץ הביטחון לשעבר של טראמפ, ג&amp;#39;ון בולטון, נידון למאסר. פתיחה מרגשת לנבחרת הידניות ההולנדית באליפות אירופה. ערב טוב. הביטקוין בהפסד משמעותי ועומד כעת בנקודה הנמוכה ביותר בשני השנים האחרונות. הירידה נובעת מהודעה כי בינה מלאכותית יכולה לשבור צורות מסוימות של אבטחה דיגיטלית. לא ברור אילו, אך מכיוון שהביטקוין תלוי... באותה אבטחה, הבעלים הפכו מודאגים. יש סכנה קיומית לביטקוין... לפי בכירים בתעשיית הקריפטו. סכנה זו נובעת מהתפתחות מהירה של דגמי AI חדשים שוב ושוב. וממחשבים קוונטיים מהירים שנמצאים בפיתוח. הביטקוין יצטרך להיות עמיד מול הכוחות החדשים הללו... כלומר להיות עמיד לאחר חישוב קוונטי, כפי שנאמר בקהילת הביטקוין. זה גם נראֶה בחברה הזו ברוטרדם, שם הם מנהלים ארנקי ביטקוין. עד היום ביטקוין נותר מחוץ למוקד. רק, כן, פורסם מהקהילה...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://npo.nl/start/afspelen/nos-journaal_107848&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>פריצות לממשל האמריקני ככל הנראה קשורות לסין</title>
+    <id>https://nos.nl/l/2642336</id>
+    <link rel="alternate" href="https://nos.nl/l/2642336"/>
+    <published>2026-12-04T22:15:26.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;האקרים הביצועיים במערכות מחשב של הממשלה האמריקאית ככל הנראה בוצעו על ידי האקרים שיש להם קשרים עם סין, מדווח ה-New York Times. בעזרת בינה מלאכותית הם חדרו בין היתר ל-CIA, ל-FBI ולמשרד החקלאות. לפי פקידים אמריקאים ומומחים, זה לא רגיל שיתבצעו בו זמנית הרבה התקפות מוצלחות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642336&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>כבשים רזות ומתות: רועה כבשים מלימבורג נתפס</title>
+    <id>https://nos.nl/l/2642335</id>
+    <link rel="alternate" href="https://nos.nl/l/2642335"/>
+    <published>2026-12-04T22:01:52.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;השופט גזר דין על רועה כבשים מלימבורג שהזניח את בע״ח שלו במשך תקופה. הכבשים היו רזים מאוד, צולעים, חולים או לפעמים שכנו מתים במרעה ימים שלמים. האיש חייב להחזיר את העדר ל־חמישים כבשים. רועה הכבשים בן ה־67 מברגן נידון גם באפריל 2024 על הזנחת בע״ח שלו.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642335&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>גבר (79) שדקר סוכן בכיוון הראש נידון לשנה וחצי מאסר</title>
+    <id>https://www.at5.nl/artikelen/241457/man-79-die-met-mes-richting-hoofd-agent-stak-krijgt-anderhalf-jaar-gevangenisstraf</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241457/man-79-die-met-mes-richting-hoofd-agent-stak-krijgt-anderhalf-jaar-gevangenisstraf"/>
+    <published>2026-12-04T21:50:56.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;תושב טרנסוואלסטראט בן 79 נידון השבוע לשמונה עשר חודשי מאסר בגין ניסיון הריגה של שוטר ואיומים על שכנו. הגבר דקר את השוטר בסכין. השוטרים הגיעו לביתו של הגבר כי התווכח עם שכנו. הוא אמר לו, &amp;#39;אני אסיים אותך,&amp;#39; ועשה תנועת חיתוך בשתי ידיו לאורך צווארו. הגבר סירב לצאת החוצה כשהשוטרים ביקשו.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241457/man-79-die-met-mes-richting-hoofd-agent-stak-krijgt-anderhalf-jaar-gevangenisstraf&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>עבודות בנייה בניהuwe Meer Oost: &#39;2800 דירות חדשות, זה דורש ביוב חדש&#39;</title>
+    <id>https://www.at5.nl/artikelen/241419/werkzaamheden-bij-nieuwe-meer-oost-2800-nieuwe-woningen-dat-vraagt-om-nieuw-riool</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241419/werkzaamheden-bij-nieuwe-meer-oost-2800-nieuwe-woningen-dat-vraagt-om-nieuw-riool"/>
+    <published>2026-12-04T21:11:00.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;התנועה השבוע נמצאת ברחוב הנק סניבליטוויאג בניויוסט. כאן מושתל תעלת ביוב חדשה עקב בניית 2800 דירות חדשות. בעקבות העבודות שביל האופניים סגור. שכונת שינקלקוורטיר, בגבול בין ניויוסט לזואיד, נמצאת בהתפתחות רבה. האזור מומר מאזור תעשייה לשכונה עירונית ירוקה. רחוב הנק סניבליטוויאג משתייך לניויה מיר אוסט. זו אחת מבין 6 השכונות שמטופלות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241419/werkzaamheden-bij-nieuwe-meer-oost-2800-nieuwe-woningen-dat-vraagt-om-nieuw-riool&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>דיירים לשעבר מסירים וילונות וחויבים לשלם 3500 אירו על ידי השופט</title>
+    <id>https://www.at5.nl/artikelen/241449/oud-bewoners-halen-gordijnen-weg-en-moeten-van-rechter-3500-euro-betalen</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241449/oud-bewoners-halen-gordijnen-weg-en-moeten-van-rechter-3500-euro-betalen"/>
+    <published>2026-12-04T21:04:04.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;הסרת וילונות מדירה שנרכשה גרמה לכך ששני הדיירים הקודמים עמדו לדין. בית המשפט קבע השבוע שהם חייבים לשלם לדיירים החדשים של הדירה 3500 אירו. הדיירים החדשים חתמו על חוזה הרכישה ב-30 ביוני 2025. ברשימת הדברים סומן האופציה &amp;#39;נשאר מאחור&amp;#39; ליד הוילונות. ביום מסירת המפתח נערכה בדיקה סופית.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241449/oud-bewoners-halen-gordijnen-weg-en-moeten-van-rechter-3500-euro-betalen&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>בניין הביטוח ברחוב ספאקלרווג נהרס: מאות דירות בדרך</title>
+    <id>https://www.at5.nl/artikelen/241456/verzekeringsgebouw-spaklerweg-afgebroken-honderden-appartementen-op-komst</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241456/verzekeringsgebouw-spaklerweg-afgebroken-honderden-appartementen-op-komst"/>
+    <published>2026-12-04T20:18:48.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;רוכבי אופניים ונהגים על רחוב ספאקלרוויק הביטו השבוע בתדהמה כאשר פתאום הופיעה חור עצום במבנה לשעבר של חברת הביטוח נסיונלה-הולנדן. הפירוק ההדרגתי של המבנה החל ביום שלישי. באמצעות מנוף ומכונות חפירה המבנה נהרס לאט לאט. שביל האופניים באומוול סגור ויש אישורים להקפות ולגרימת רעש.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241456/verzekeringsgebouw-spaklerweg-afgebroken-honderden-appartementen-op-komst&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מיליונים עבור ניואו-ווסט, אך עדיין מעט תוצאות: סגן ראש העיר רוצה &#39;מיקוד ועשיית עסקים&#39;</title>
+    <id>https://www.at5.nl/artikelen/241453/miljoenen-voor-nieuw-west-amsterdam-mbarki</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241453/miljoenen-voor-nieuw-west-amsterdam-mbarki"/>
+    <published>2026-12-04T18:36:15.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;פיצוצים באוסדורפ וסלוטרמיר, סכסוכים בין כנופיות נעורים, ההטרדה של נשים ברחוב ומיליונים של כספי תעסוקה לנוער שעשויים להיגמר אצל פושעים: נייו-ווסט מופיעה בעיתונים בחודשים האחרונים בעיקר עם חדשות רעות. עם זאת, חבר העירייה סופיאן מבארקי (PRO), האחראי על תוכנית המאסטר של נייו-ווסט ושאותו עצמו תושב האזור, רואה גם הזדמנויות. &amp;quot;כותרות העיתון הללו אינן יפות, וזה פשוט לא טוב,&amp;quot; הוא אומר בפארק פוליטיק.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241453/miljoenen-voor-nieuw-west-amsterdam-mbarki&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מנו כנראה יכול להתנפח לאלפי אירו בשיעורים בבית ספר לנהיגה נלן</title>
+    <id>https://www.at5.nl/artikelen/241451/manu-kan-waarschijnlijk-fluiten-naar-duizenden-euros-aan-lessen-bij-rijschool-nelen</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241451/manu-kan-waarschijnlijk-fluiten-naar-duizenden-euros-aan-lessen-bij-rijschool-nelen"/>
+    <published>2026-12-04T18:04:26.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;מעל 3000 אירו שילם מאנו לבית ספר לנהיגה נלן כדי להשיג את רישיון הנהיגה שלו. כעת, כשהחברה ככל הנראה הולכת לפשיטת רגל, חלק גדול מהסכום ששילם ייעלם. &amp;quot;אני מאוד כועס. הכול ספונטני ובעיקר מאוד לא בטוח.&amp;quot; במשך חורף אחד, הרכיב מאנו דוכנים בשוק דפרמרקט במזרח כדי לחסוך לרישיון הנהיגה שלו. בקיץ האחרון רכש, על פי המלצת אמו, חבילת ארבעים שיעורים בבית ספר לנהיגה נלן, בשווי 3100 אירו.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241451/manu-kan-waarschijnlijk-fluiten-naar-duizenden-euros-aan-lessen-bij-rijschool-nelen&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מעריצים לא יכולים לחכות להופעת הקאמבק של דואו הראפ SBMG מדרום-מזרח: &quot;את זה אתם לא רוצים לפספס&quot;</title>
+    <id>https://www.at5.nl/artikelen/241450/fans-kunnen-niet-wachten-op-comebackconcert-rapduo-sbmg-uit-zuidoost-dit-wil-je-niet-missen</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241450/fans-kunnen-niet-wachten-op-comebackconcert-rapduo-sbmg-uit-zuidoost-dit-wil-je-niet-missen"/>
+    <published>2026-12-04T17:00:00.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;זה היה חדשות גדולות בקרייננסט, כשצמד ההיפ הופ SBMG הכריז על חזרתו באביב האחרון. עכשיו זה כמעט קרה: מחר בערב יופיעו הנקי T וצ&amp;#39;יב שוב יחד על הבמה ב-Ziggo Dome לאחר שנים. ותושבי השכונה שממנה מגיע הצמד לא יכולים לחכות. בשכונה שבה ראתה קבוצת הראפ אור יום, אוהדים נרגשים. &amp;quot;אני ממש מצפה לכך&amp;quot;, אומר תושב השכונה שהצליח להשיג כרטיס. &amp;quot;SBMG, אתה לא רוצה לפספס את זה, תאמין לי&amp;quot;, מספר אחר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241450/fans-kunnen-niet-wachten-op-comebackconcert-rapduo-sbmg-uit-zuidoost-dit-wil-je-niet-missen&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מועדון חובבים או הקלאסיקה של אייאקס ברבע שמינית הגמר של גביע KNVB</title>
+    <id>https://www.at5.nl/artikelen/241448/amateurclub-of-klassieker-voor-ajax-in-achtste-finale-knvb-beker</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241448/amateurclub-of-klassieker-voor-ajax-in-achtste-finale-knvb-beker"/>
+    <published>2026-12-04T16:55:27.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;אייאקס תשחק ברבע גמר גביע KNVB בארנה של יוהאן קרויף נגד GVVV או פיינורד. זה מה שההגרלה הראתה זה עתה. המשחק בין GVVV לפיינורד ייערך ב-16 בדצמבר. אז ייקבע אם החובבים מוונדהאל יבואו לארנה של יוהאן קרויף, או אם זה יהיה הקלאסיקו. אייאקס הגיעה לרבע הגמר אמש לאחר שניצחה 5-2 את קבוצת הדיוויזיה הראשונה FC דן בוש. זה קרה בסיבוב השני של גביע הנבחרות. זה היה הסיבוב הראשון שבו אייאקס יצאה לפעולה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241448/amateurclub-of-klassieker-voor-ajax-in-achtste-finale-knvb-beker&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>אוניה עומדת לשקוע בסמוך לגשר אמסטרדם</title>
+    <id>https://www.at5.nl/artikelen/241452/schip-dreigt-te-zinken-in-buurt-van-amsterdamsebrug</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241452/schip-dreigt-te-zinken-in-buurt-van-amsterdamsebrug"/>
+    <published>2026-12-04T16:04:56.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;אונייה אי פעם איימה לשקוע אחה&amp;quot;צ בתעלת אמסטרדם-ריין, בקרבת גשר אמסטרדם. בזכות התערבות כבאות ונמל העניין נמנע המקרה. בסביבות השעה 16:30 הושמעה אזעקה. דובר כבאות מסר כי האונייה סופגת מים ושגם סירת כיבוי וגם סירות של נמל אמסטרדם מנסים לשאוב את המים. גם כלי שיט סמוכים נרתמו לעזרה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241452/schip-dreigt-te-zinken-in-buurt-van-amsterdamsebrug&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>קורבן של פגיעה על ידי אוטובוס ברחוב אמסטלווינסה overleden</title>
+    <id>https://www.at5.nl/artikelen/241445/slachtoffer-van-aanrijding-met-bus-op-amstelveenseweg-overleden</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241445/slachtoffer-van-aanrijding-met-bus-op-amstelveenseweg-overleden"/>
+    <published>2026-12-04T14:16:35.000Z</published>
+    <updated>2026-12-05T10:18:23.041Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;האופנאי בן ה-74 שהתנגש בחודש שעבר עם אוטובוס ברחוב אמסטלווינסה מת בבית החולים. כך הודיעה היום המשטרה. הקורבן הובא לבית החולים לאחר התאונה שהתרחשה ב-23 בנובמבר. אתמול הוא מת.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241445/slachtoffer-van-aanrijding-met-bus-op-amstelveenseweg-overleden&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>RVD מפרסם תמונות חדשות של משפחת המלוכה, אבל הנסיכה ביאטריקס נעדרת</title>
+    <id>https://nos.nl/l/2642235</id>
+    <link rel="alternate" href="https://nos.nl/l/2642235"/>
+    <published>2026-12-04T12:41:54.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;לראשונה מזה שש שנים, שירות המידע הממשלתי (RVD) פרסם תמונות של משפחת המלוכה. הם נוצרו על ידי אוף ורשורן, הידוע בעיקר בזכות דיוקנאותיו של הולנדים מפורסמים וספרי הבישול שהוא מכין יחד עם בת זוגו איווט ואן בובן. התמונות צולמו בספטמבר בארמון Noordeinde, כך מדווח ה-RVD. בהתחשב בלבוש שהאורנג&amp;#39;ים לובשים, יש סיכוי טוב שזה קרה במהלך יום התקציב.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642235&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>השר רוצה להתמודד עם &#39;טריק אופניים רזים&#39; עם חוקי אופניים שמנים חדשים</title>
+    <id>https://nos.nl/l/2642234</id>
+    <link rel="alternate" href="https://nos.nl/l/2642234"/>
+    <published>2026-12-04T12:36:34.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;השר קרמנס (תשתיות) מבקש להעריך מה זה אופנוע שמן על סמך עובי הצמיג, המשקל והאוכף. תהיה קטגוריה מיוחדת לאותם אופניים שמן, עם חוקים משלה. כבר שנים מדברים על חוקים מחמירים לאופניים שמנים, אבל לפי קודמיו של קארמנס זה לא הגיוני. הם הזהירו כי יצרני אופני השמן יתאימו במהירות את האופניים כדי לא להיכנס לקטגוריה עם כללים מחמירים יותר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642234&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>התביעה דורשת 3 שנות מאסר נגד חשוד בתקיפה קטלנית במהלך סכסוך כפתור בסופרמרקט</title>
+    <id>https://www.at5.nl/artikelen/241442/om-eist-3-jaar-cel-tegen-verdachte-van-dodelijke-mishandeling-bij-voordringruzie-in-supermarkt</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241442/om-eist-3-jaar-cel-tegen-verdachte-van-dodelijke-mishandeling-bij-voordringruzie-in-supermarkt"/>
+    <published>2026-12-04T12:32:00.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;לפני 26 דקות · שונה לפני 14 דקות מאת: Maarten Westerduin &amp;amp; Justine van Overeem · צילום: AT5 Oussama T. (34), החשוד בהדחת גבר בן 53 בסופרמרקט בבוס אן לומרפליין, נידון ל-3 שנות מאסר. ת&amp;#39; עצמו מספר כי הנפגע איים עליו וכי פעל מתוך הגנה עצמית. הקורבן נקלע לתרדמת ומת שמונה חודשים לאחר מכן.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241442/om-eist-3-jaar-cel-tegen-verdachte-van-dodelijke-mishandeling-bij-voordringruzie-in-supermarkt&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>ספינה מתנגשת בגשר בין נורדהורן לזוודהורן בחרונינגן בערפל</title>
+    <id>https://nos.nl/l/2642233</id>
+    <link rel="alternate" href="https://nos.nl/l/2642233"/>
+    <published>2026-12-04T12:29:36.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;ספינה פגעה הבוקר בגשר מעל תעלת ואן סטארקנבורג בין נורדהורן לזוודהורן (גרונינגן). לפי RTV Noord, זה כנראה נבע מראות לקויה עקב ערפל. הספינה פאטה מורגנה התנגשה בגשר בסביבות השעה 11:00. הסקיפר אומר שהוא ערך הערכה שגויה. &amp;quot;אני קצת מופתע,&amp;quot; אמר הסקיפר. ככל הידוע לנו, איש לא נפגע.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642233&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מהדורת NOS Journaal · 13:00</title>
+    <id>https://npo.nl/start/afspelen/nos-journaal_107863</id>
+    <link rel="alternate" href="https://npo.nl/start/afspelen/nos-journaal_107863"/>
+    <published>2026-12-04T12:00:00.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NPO"/>
+    <summary type="html">&lt;p&gt;צהריים טובים. זו השעה 13:00. חֲדָשׁוֹת. מאות אלפי משקי בית עם הסקה מחוזית... ישלמו בשנה הבאה משמעותית יותר. וגם חדשות ספורט. קספר קורבו ומרית סטנברגן בחיפוש אחר מדליות באליפות העולם בשחייה בבריכות קצרות בבייג&amp;#39;ינג. 700,000 בתי האב שמחוברים לרשת חימום... או הסקה מחוזית, ייאלצו לשלם מאות יורו יותר בשנה הבאה. זאת בשל תעריפי מקסימום גבוהים יותר שקבעה רשות הצרכנות והשווקים. לאנשים עם הסקה מחוזית אין ברירה... בין חוזים שונים וספקי אנרגיה רבים. הם קשורים לחברת חימום אחת. כדי להגן על הצרכנים, הרגולטור קבע תעריפים מקסימליים... כדי שחברות החימום לא יפיקו רווחים גבוהים במיוחד. אז אנחנו בודקים אם הם לא עושים רווחים עודפים על אספקת החום. אם יעשו כן, ננקוט פעולה ונוכל לאלץ חברות... להחזיר את התשלום היתר ללקוחותיהן. המחיר לצרכן עבור חום צמוד למחיר הגז הטבעי.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://npo.nl/start/afspelen/nos-journaal_107863&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>רחפנים עפים מעל צריפים ותחנות כוח בצפון הולנד כמעט מדי שבוע</title>
+    <id>https://nos.nl/l/2642229</id>
+    <link rel="alternate" href="https://nos.nl/l/2642229"/>
+    <published>2026-12-04T11:53:21.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;כמעט מדי שבוע, מל&amp;quot;טים לא ידועים מזוהים מעל תשתית חיונית בצפון הולנד. כך אמר מפקד המשטרה מרטין סיטלסינג ל-RTV Noord. מבחינת המשטרה, התצפיות מביאות ל&amp;quot;חקירה אדירה&amp;quot;. המל&amp;quot;טים טסים באתרים צבאיים, תשתיות גז, מרכזי נתונים ותחנות כוח. זה הופך את הנושא למורכב, אומר מפקד המשטרה של צפון הולנד.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642229&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>נשים בניימגן צפו בחדרי סטודנטים: &#39;מרגיש קצת לא בטוח&#39;</title>
+    <id>https://nos.nl/l/2642228</id>
+    <link rel="alternate" href="https://nos.nl/l/2642228"/>
+    <published>2026-12-04T11:43:27.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;סטודנטיות בניימגן מספרות שהן מרגלות אחריהם בחדרי הסטודנטים שלהן במשך זמן רב. חברת דיור לסטודנטים SSH&amp;amp; ממליצה לדיירי מתחמי הסטודנטים לסגור את הווילונות בשעות הערב. אבטחה הופעלה גם היא, מדווח Omroep Gelderland. לדברי תלמידי שני מתחמי סטודנטים, זה קורה לפחות מאז ינואר 2025.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642228&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>חשודים בחבלה ברכבת ביום התקציב שנחשדו בעבר בתכנון לתקוף את פסגת נאט&quot;ו</title>
+    <id>https://nos.nl/l/2642227</id>
+    <link rel="alternate" href="https://nos.nl/l/2642227"/>
+    <published>2026-12-04T11:40:28.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;הגבר בן ה-49 והאישה בת 41 מדרנטה החשודים במעורבות בחבלה ברכבת ביום התקציב, נעצרו בעבר בחשד להשתתפות ברשת טרור. כך מדווח ה-AD לאחר תחקיר בשיתוף העיתון האזורי &amp;quot;דה סטנטור&amp;quot;. אומרים שהשניים שייכים לריבונים, קבוצה של אנשים המשוכנעים שלממשלה אין שום דבר עליהם.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642227&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Halsema תבחן את הרחבת האיסור על התכנסויות בניו-ווסט לאחר הפחדה של נשים</title>
+    <id>https://www.at5.nl/artikelen/241436/halsema-gaat-uitbreiding-samenscholingsverbod-nieuw-west-bekijken-na-intimidatie-vrouwen</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241436/halsema-gaat-uitbreiding-samenscholingsverbod-nieuw-west-bekijken-na-intimidatie-vrouwen"/>
+    <published>2026-12-04T11:34:00.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;ראש העיר האלסמה יראה אם ​​ניתן להרחיב עוד את האיסור על התכנסויות החל בניו-ווסט. ראש העיר אמר זאת אתמול בישיבת ועדת הניהול והבטיחות. הסיבה היא מחקר שערכה העירייה בספטמבר, ממנו עולה כי נשים חשות לא בטוחות בגלל קבוצות גדולות של צעירים שמסתובבים. הנושא הובא לידיעתה של יועצת VVD דורל קוק. &amp;quot;יורקים על נשים, רודפים אחריהן, מתעללים מילולית וצועקים עליהן.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241436/halsema-gaat-uitbreiding-samenscholingsverbod-nieuw-west-bekijken-na-intimidatie-vrouwen&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>פודקאסט פוליטי: הונאה אפשרית במיליונים בעבודת נוער ו-PRO משתמשת בבינה מלאכותית לרוב</title>
+    <id>https://www.at5.nl/artikelen/241441/politieke-podcast-mogelijk-miljoenenfraude-bij-jongerenwerk-en-pro-gebruikt-het-vaakst-ai</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241441/politieke-podcast-mogelijk-miljoenenfraude-bij-jongerenwerk-en-pro-gebruikt-het-vaakst-ai"/>
+    <published>2026-12-04T11:27:57.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;בדיון חירום על המיליונים האפשריים בכספי הסבסוד לעבודות נוער שעברו מעילה, התברר שוב עד כמה אגפי העירייה מתקשרים ביניהם. השבוע עם ניקולאי ברנן מ-AT5, Marijn Schrijver מ-De Telegraaf ו-Roos van Riel מ-Het Parool. בשל דיון החירום הזה נדחה הדיון על המעבר הגדול בטיפול בנוער - לתסכול כולם. וגם: האם סירת השתן ביום המלך היא רעיון טוב?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241441/politieke-podcast-mogelijk-miljoenenfraude-bij-jongerenwerk-en-pro-gebruikt-het-vaakst-ai&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>המשטרה מצאה 593 קילו של זיקוקים כבדים בטנדר במהלך בקרת התנועה</title>
+    <id>https://nos.nl/l/2642224</id>
+    <link rel="alternate" href="https://nos.nl/l/2642224"/>
+    <published>2026-12-04T11:13:27.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;המשטרה מצאה 593 קילו של זיקוקים כבדים בטנדר במהלך עצירת תנועה רגילה ליד Hoogeveen. הנהג בן 45 מעיריית דרנטה זו נעצר. הזיקוקים הוחרמו. לאחר הגילוי חקרה המשטרה גם את ביתו של החשוד, אך לא נמצא שם דבר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642224&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>לא ברור אם חבילות דרך Action Pepernoot יגיעו בזמן לאחר פריצת כרטיס מתנה</title>
+    <id>https://nos.nl/l/2642223</id>
+    <link rel="alternate" href="https://nos.nl/l/2642223"/>
+    <published>2026-12-04T11:11:32.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;עקב מתקפת הסייבר ב-Intersolve, החברה השולטת בטכנולוגיה מאחורי יותר מ-80 אחוז מכרטיסי המתנה בהולנד, המתנות של Actie Pepernoot נמצאות בסכנה שלא יגיעו בזמן לערב חג המולד, ב-5 בדצמבר. עדיין צריך להזמין מתנה לכ-2,000 ילדים. צוות חירום של הקרן הלאומית לעזרת ילדים ימשיך לפעול הערב לעיבוד משאלות המתנה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642223&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שני עובדי בית מרקחת נעצרו בגין מעילה במספר רב של תרופות</title>
+    <id>https://nos.nl/l/2642222</id>
+    <link rel="alternate" href="https://nos.nl/l/2642222"/>
+    <published>2026-12-04T11:09:03.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;אישה מהוטן וגבר מהאג נעצרו בגין מעילה במספר רב של אופיאטים ותרופות אחרות. שניהם עבדו בבית מרקחת בהאוטן. המשטרה פתחה בחקירה לאחר שהרוקח דיווח על נעדר מספר רב של תרופות וחומרים נרקוטיים. במהלך החקירה, האישה בת ה-25 מהוטן הגיעה במהירות לעיני המשטרה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642222&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>לפחות 25 אנשים מתים בהודו לאחר שתיית אלכוהול אולי לא חוקי</title>
+    <id>https://nos.nl/l/2642221</id>
+    <link rel="alternate" href="https://nos.nl/l/2642221"/>
+    <published>2026-12-04T10:58:55.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;לפחות 25 בני אדם מתו בהודו לאחר ששתו אלכוהול שעל פי החשד מיוצר באופן בלתי חוקי. מספר ההרוגים צפוי לעלות. לפחות 36 בני אדם אושפזו בבית החולים, בהם כמה במצב קשה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642221&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מכתביה של המלכה אליזבת השנייה שנמכרו במכירה פומבית, &quot;היא אהבה סוסים אפילו יותר ממה שחשבה&quot;</title>
+    <id>https://nos.nl/l/2642220</id>
+    <link rel="alternate" href="https://nos.nl/l/2642220"/>
+    <published>2026-12-04T10:55:11.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;אוסף של כחמישים מכתבים בכתב יד, תזכירים וכרטיסי חג המולד מהמלכה המנוחה של בריטניה אליזבת השנייה נמכר ב-13,000 פאונד. כך דיווח בית המכירות הפומביות בלונדון בונהמס. המקבילה היא קצת פחות מ-16,000 יורו. הקונה לא פורסם. האוסף מורכב משבעה מכתבים, שנים עשר כרטיסי חג המולד ו-37 מזכרים.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642220&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>הקבינט נואם על ידי היועמ&quot;ש בנושא התמודדות עם נזקי רעידת האדמה בדרנטה</title>
+    <id>https://nos.nl/l/2642219</id>
+    <link rel="alternate" href="https://nos.nl/l/2642219"/>
+    <published>2026-12-04T10:51:20.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;למזכיר המדינה דה בת לאקלים וצמיחה ירוקה פנה נציב תלונות הציבור הלאומי בנוגע לטיפול בנזק לאחר רעידת אדמה בדרנטה במרץ השנה. בלילה שבין 13 ל-14 במרץ נפגעה דרנטה ברעידת אדמה בעוצמה של 3.0. זו הייתה רעידת האדמה החזקה ביותר במחוז זה 25 שנה. מוקד הרעש היה בג&amp;#39;ילברוק, ליד שדה הגז Eleveld, שם הופץ גז עד לשנה שעברה.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642219&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>אין לבטל את תשלומי הקנסות למבקשי מקלט על ידי שופט: הממשלה בערעור</title>
+    <id>https://nos.nl/l/2642216</id>
+    <link rel="alternate" href="https://nos.nl/l/2642216"/>
+    <published>2026-12-04T10:39:47.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;הממשלה מערערת על פסיקת השופט לפיה אין לבטל את תשלומי הקנסות בתיקי מקלט. השר ואן דן ברינק למקלט והגירה: &amp;quot;זה חוסך מאות מיליוני יורו בשנה שעלינו לשלם כעת. אנחנו מאמינים שמוצדק לבטל אותם&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642216&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>מדרגות נעות בתחנות נסגרו ללא הגבלת זמן לאחר תאונה בזירה ביילמר</title>
+    <id>https://www.at5.nl/artikelen/241437/roltrappen-op-stations-voor-onbepaalde-tijd-dicht-na-ongeluk-op-bijlmer-arena</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241437/roltrappen-op-stations-voor-onbepaalde-tijd-dicht-na-ongeluk-op-bijlmer-arena"/>
+    <published>2026-12-04T10:29:00.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;ל-ProRail אין עדיין מושג כמה זמן המדרגות הנעות שנבדקות לאחר התאונה בתחנת Bijlmer Arena יהיו קבועות לפני שבועיים. לאחר תאונה זו נסגרו שמונה עשר מדרגות נעות בתחנות ברחבי הארץ, כולל בתחנת אמסטל. ProRail עורכת חקירה טכנית של סיבת הפגם והודיעה היום ל-AT5 כי עדיין לא ברור כמה זמן זה ייקח.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241437/roltrappen-op-stations-voor-onbepaalde-tijd-dicht-na-ongeluk-op-bijlmer-arena&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>בית המשפט חייב להעריך מחדש את העלאות התעריפים של וטנפול</title>
+    <id>https://nos.nl/l/2642215</id>
+    <link rel="alternate" href="https://nos.nl/l/2642215"/>
+    <published>2026-12-04T10:18:33.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;על בית המשפט להעריך מחדש האם שינויי התעריפים הביניים של וטנפול עבור לקוח עם חוזה משתנה במהלך משבר האנרגיה היו בלתי הוגנים. כך החליט בית המשפט העליון. לפני יותר משנה זכה לקוח של חברת האנרגיה בפעם השנייה בתיק על שינויי התעריפים הזמניים. ראשית, שופט קבע ש-Vattenfall עשתה טעות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642215&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>חמישה הרוגים בתקרית במרכז המחקר הגרעיני הרוסי</title>
+    <id>https://nos.nl/l/2642213</id>
+    <link rel="alternate" href="https://nos.nl/l/2642213"/>
+    <published>2026-12-04T09:41:39.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;חמישה בני אדם נהרגו בתקרית במרכז מחקר גרעיני ברוסיה. כך דיווח המשרד הרוסי למצבי חירום. לפי נתוני המשרד, שריפה פרצה במרכז המחקר בעיר סרוב. אומרים שזה קרה בחלק מהמתחם שבו לא נעשה שימוש בחומר גרעיני. השריפה כובתה במהירות, כך נמסר בהודעת המשרד.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642213&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>לאחר ניסיון חבלה כושל מהמחנה שלו, אייזנקוט מתקרב צעד אחד יותר לממשלת ישראל</title>
+    <id>https://nos.nl/l/2642211</id>
+    <link rel="alternate" href="https://nos.nl/l/2642211"/>
+    <published>2026-12-04T09:24:31.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;זו לא הפעם הראשונה שהקמת הקואליציה בישראל מידרדרת לאופרת סבון. בזמן שאייזנקוט כמעט השלים את ממשלתו השבוע, מנהיג אופוזיציה מהגוש שלו ניסה לסכל אותו. זה התברר כבלתי מועיל: אייזנקוט נראה כעת יותר קרוב לממשלה מבעבר. ראש הצבא לשעבר אמר אמש לאחר פגישה עם שותפיו: &amp;quot;בסבלנות ובנחישות השינוי יגיע. אנחנו מבטיחים&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642211&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>גבר נפצע ברגל לאחר דקירה ברחוב אוסטרדוקסטראאט</title>
+    <id>https://www.at5.nl/artikelen/241434/man-gewond-aan-voet-na-steekpartij-op-oosterdoksstraat</id>
+    <link rel="alternate" href="https://www.at5.nl/artikelen/241434/man-gewond-aan-voet-na-steekpartij-op-oosterdoksstraat"/>
+    <published>2026-12-04T09:06:51.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="AT5"/>
+    <summary type="html">&lt;p&gt;גבר נפצע ברגלו במהלך דקירה ברחוב אוסטרדוקסטראאט במרכז אמש. טרם ידוע מה גרם לדקירה. טרם נעצר חשוד, המשטרה חוקרת את האירוע. הדקירה אירעה קצת לפני חצות. הקורבן הוא אדם ללא מקום מגורים קבוע. ה-Oosterdoksstraat הוא רחוב שקט שבו הומלסים ישנים בחוץ באופן קבוע.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.at5.nl/artikelen/241434/man-gewond-aan-voet-na-steekpartij-op-oosterdoksstraat&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>חג המולד נשאר הבוס, פחות ופחות הולנדים חוגגים את סינטרקלאס</title>
+    <id>https://nos.nl/l/2642206</id>
+    <link rel="alternate" href="https://nos.nl/l/2642206"/>
+    <published>2026-12-04T08:44:23.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;פחות ופחות הולנדים חוגגים את החגים בדצמבר, לפי מחקר של ABN Amro. חג המולד, סינטרקלאס וערב השנה החדשה נחגגים פחות. חג המולד הוא הפופולרי ביותר מבין שלושת החגים. השנה, כ-78 אחוז מההולנדים חוגגים את הפסטיבל הזה. עם זאת, הפופולריות ירדה בשנים האחרונות: ב-2022 83 אחוז חגגו את חג המולד ובשנה שעברה זה היה 80 אחוז.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642206&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>שביל ההרס בטילבורג לאחר הצתות: נזק ל-15 מכוניות ותחנה</title>
+    <id>https://nos.nl/l/2642204</id>
+    <link rel="alternate" href="https://nos.nl/l/2642204"/>
+    <published>2026-12-04T08:24:47.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;אדם נעצר הבוקר בטילבורג לאחר סדרת הצתות. הוא תושב העיר בן 36. הוא חשוד בהצתת מכוניות וחפצים, כולל בתחנה. הוא גם אמר כי כיב מצבת עבדות עם נוזל דליק. לפי Omroep Brabant, הוא הצית לראשונה מכוניות בג&amp;#39;אווהסטראט, במזרח העיר, בסביבות השעה 5:30 בבוקר.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642204&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>עובד נאס&quot;א גונב גלגל של רובר ירח ומעמיד אותו למכירה כמעט לכלום</title>
+    <id>https://nos.nl/l/2642198</id>
+    <link rel="alternate" href="https://nos.nl/l/2642198"/>
+    <published>2026-12-04T08:05:03.000Z</published>
+    <updated>2026-12-04T12:59:12.806Z</updated>
+    <author><name>חדשות הולנד</name></author>
+    <category term="NOS"/>
+    <summary type="html">&lt;p&gt;עובד לשעבר של נאס&amp;quot;א גנב גלגל רובר ירח והעמיד אותו למכירה בפייסבוק. הגבר בן ה-28 ביקש כ-1,850 יורו עבור הגלגל, בעוד ששוויו מוערך ביותר מ-37,000 יורו. האיש עבד כעובד קבלן בנאס&amp;quot;א ולקח את ההגה במהלך בדיקות במרכז החלל ג&amp;#39;ונסון ביוסטון. עמית גילה את הפרסומת ודיווח עליה לרשויות.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nos.nl/l/2642198&quot;&gt;למקור&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+</feed>
