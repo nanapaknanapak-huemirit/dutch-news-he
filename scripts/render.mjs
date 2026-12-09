@@ -1,4 +1,4 @@
-import { escapeHtml, normalizeSpace } from './lib/text.mjs';
+import { articleSlug, escapeHtml, normalizeSpace } from './lib/text.mjs';
 import { editionDate, TIME_ZONE } from './lib/state.mjs';
 import { formatDuration } from './lib/ffmpeg.mjs';
 
@@ -70,8 +70,16 @@ function renderCard(item, options = {}) {
     : `<span class="placeholder" aria-hidden="true">${escapeHtml(SOURCE_LABELS[source] || source)}</span>`;
   const isNew = item.isNew === true;
   const audioEntry = options.audio?.get(item.id);
+  const broadcastEntry = options.broadcasts?.get(item.id);
   const listen = audioEntry
     ? `<button class="listen" type="button" data-audio="${escapeHtml(`${prefix}audio/items/${audioEntry.name}`)}" aria-pressed="false" aria-label="האזן לכתבה: ${escapeHtml(item.titleHe || item.titleNl)}"><span class="listen-icon" data-icon aria-hidden="true">▶</span><span data-label>האזן</span></button>`
+    : '';
+  const listenFull = broadcastEntry
+    ? `<button class="listen listen-full" type="button" data-audio="${escapeHtml(`${prefix}audio/broadcasts/${broadcastEntry.name}`)}" data-standalone aria-pressed="false" data-label-idle="מהדורה מלאה" data-label-playing="עצור" aria-label="האזן למהדורה המלאה: ${escapeHtml(item.titleHe || item.titleNl)}"><span class="listen-icon" data-icon aria-hidden="true">▶</span><span data-label>מהדורה מלאה</span></button>`
+    : '';
+  const listenGroup = listen || listenFull ? `<div class="listen-group">${listen}${listenFull}</div>` : '';
+  const readArticle = options.articles?.has(item.id)
+    ? `<a class="read-article" href="${prefix}articles/${articleSlug(item.id)}.html" aria-label="קרא את הכתבה המלאה בעברית: ${escapeHtml(item.titleHe || item.titleNl)}">קרא כתבה</a>`
     : '';
   return `
       <article class="card" data-source="${escapeHtml(source)}" data-new="${isNew}">
@@ -88,7 +96,7 @@ function renderCard(item, options = {}) {
           <p class="summary">${escapeHtml(item.summaryHe || item.summaryNl)}</p>
           <p class="original" lang="nl" dir="ltr">${escapeHtml(item.titleNl)}</p>
           <div class="card-actions">
-            ${listen}
+            <div class="card-tools">${listenGroup}${readArticle}</div>
             <a class="source-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">למקור ↗</a>
           </div>
         </div>
@@ -139,8 +147,29 @@ function filterButtons(counts) {
     .join('');
 }
 
-function renderAudioBar({ bulletin, newCount, prefix = '' }) {
+function renderBulletinReading(reading) {
+  if (!reading.length) return '';
+  const items = reading
+    .map(
+      (entry) => `
+      <li>
+        <h3><a href="${escapeHtml(entry.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entry.title)}</a></h3>
+        <p>${escapeHtml(entry.summary)}</p>
+      </li>`,
+    )
+    .join('');
+  return `
+  <section class="bulletin-reading" id="bulletin-reading" aria-label="קריאת מהדורת הבוקר" hidden>
+    <h2>מהדורת הבוקר — קריאה</h2>
+    <ol>${items}</ol>
+  </section>`;
+}
+
+function renderAudioBar({ bulletin, newCount, reading = [], prefix = '' }) {
   if (!bulletin?.name) return '';
+  const readToggle = reading.length
+    ? `<button class="read-toggle" type="button" data-read-toggle aria-expanded="false" aria-controls="bulletin-reading"><span data-read-label>קריאה</span></button>`
+    : '';
   return `
   <section class="audio-bar" aria-label="האזנה למהדורה היומית">
     <div class="audio-copy">
@@ -150,9 +179,13 @@ function renderAudioBar({ bulletin, newCount, prefix = '' }) {
     </div>
     <div class="audio-actions">
       <audio id="bulletin-player" controls preload="metadata" src="${prefix}audio/${escapeHtml(bulletin.name)}"></audio>
-      <button class="play-all" type="button" data-play-all><span aria-hidden="true">▶</span> האזן לכל העדכון</button>
+      <div class="audio-buttons">
+        <button class="play-all" type="button" data-play-all><span aria-hidden="true">▶</span> האזן לכל העדכון</button>
+        ${readToggle}
+      </div>
     </div>
-  </section>`;
+  </section>
+  ${renderBulletinReading(reading)}`;
 }
 
 function renderWhatsNew(items, prefix = '') {
@@ -238,9 +271,22 @@ ${body}
     });
   });
 
+  const readToggle = document.querySelector('[data-read-toggle]');
+  const readingPanel = document.getElementById('bulletin-reading');
+  if (readToggle && readingPanel) {
+    readToggle.addEventListener('click', () => {
+      const expanded = readToggle.getAttribute('aria-expanded') === 'true';
+      readToggle.setAttribute('aria-expanded', String(!expanded));
+      readingPanel.hidden = expanded;
+      const label = readToggle.querySelector('[data-read-label]');
+      if (label) label.textContent = expanded ? 'קריאה' : 'סגירה';
+    });
+  }
+
   const itemPlayer = document.getElementById('item-player');
   const bulletin = document.getElementById('bulletin-player');
-  const listenButtons = [...document.querySelectorAll('[data-audio]')];
+  const allAudioButtons = [...document.querySelectorAll('[data-audio]')];
+  const listenButtons = allAudioButtons.filter((button) => !button.hasAttribute('data-standalone'));
   let current = null;
 
   const setState = (button, playing) => {
@@ -248,8 +294,10 @@ ${body}
     button.setAttribute('aria-pressed', String(playing));
     const icon = button.querySelector('[data-icon]');
     const label = button.querySelector('[data-label]');
+    const idleLabel = button.dataset.labelIdle || 'האזן';
+    const playingLabel = button.dataset.labelPlaying || 'עצור';
     if (icon) icon.textContent = playing ? '❚❚' : '▶';
-    if (label) label.textContent = playing ? 'עצור' : 'האזן';
+    if (label) label.textContent = playing ? playingLabel : idleLabel;
   };
 
   const playButton = (button) => {
@@ -265,14 +313,19 @@ ${body}
     itemPlayer.play().catch(() => setState(button, false));
   };
 
-  listenButtons.forEach((button) => button.addEventListener('click', () => playButton(button)));
+  allAudioButtons.forEach((button) => button.addEventListener('click', () => playButton(button)));
 
   itemPlayer?.addEventListener('play', () => { if (current) setState(current, true); });
   itemPlayer?.addEventListener('pause', () => { if (current) setState(current, false); });
   itemPlayer?.addEventListener('ended', () => {
-    if (current) setState(current, false);
+    const finished = current;
+    if (finished) setState(finished, false);
+    if (!finished || finished.hasAttribute('data-standalone')) {
+      current = null;
+      return;
+    }
     const visible = listenButtons.filter((button) => !button.closest('[hidden]'));
-    const index = visible.indexOf(current);
+    const index = visible.indexOf(finished);
     const next = visible[index + 1];
     if (next) playButton(next);
   });
@@ -294,7 +347,60 @@ ${body}
 `;
 }
 
-export function renderHome({ items, editions, edition, status, generatedAt, audio, qrSvg, siteUrl }) {
+export function renderArticlePage({ item, article, audio, prefix = '../' }) {
+  const source = item.source || 'nos';
+  const title = item.titleHe || item.titleNl;
+  const paragraphs = (article.bodyHe?.length ? article.bodyHe : [item.summaryHe || item.summaryNl])
+    .filter(Boolean)
+    .map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`)
+    .join('\n');
+  const listen = audio
+    ? `<button class="listen" type="button" data-audio="${escapeHtml(`${prefix}audio/items/${audio.name}`)}" aria-pressed="false" aria-label="האזן לכתבה: ${escapeHtml(title)}"><span class="listen-icon" data-icon aria-hidden="true">▶</span><span data-label>האזן</span></button>`
+    : '';
+  const edition = item.firstSeenEdition || item.lastSeenEdition;
+  const archiveLink = edition
+    ? `<a href="${prefix}archive/${escapeHtml(edition)}.html">המהדורה המלאה</a>`
+    : '';
+  const body = `
+  <nav class="article-nav">
+    <a href="${prefix}index.html">← המהדורה היומית</a>
+    ${archiveLink}
+  </nav>
+  <article class="article-page" data-source="${escapeHtml(source)}">
+    <header class="article-head">
+      <div class="card-meta">
+        <span class="src src-${escapeHtml(source)}">${escapeHtml(item.sourceLabel || SOURCE_LABELS[source] || source)}</span>
+        <time datetime="${escapeHtml(item.published || '')}">${escapeHtml(formatItemTime(item.published))}</time>
+      </div>
+      <h1>${escapeHtml(title)}</h1>
+      <p class="original article-original" lang="nl" dir="ltr">${escapeHtml(item.titleNl)}</p>
+      <div class="article-actions">
+        ${listen}
+        <a class="source-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">למקור ההולנדי ↗</a>
+      </div>
+    </header>
+    <div class="article-body">
+      ${paragraphs}
+    </div>
+    <p class="article-note">תרגום עברי של הכתבה מ־${escapeHtml(item.sourceLabel || SOURCE_LABELS[source] || source)}. <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">הכתבה המקורית</a></p>
+  </article>
+`;
+  return layout({ title: `${title} — חדשות הולנד`, prefix, body });
+}
+
+export function renderHome({
+  items,
+  editions,
+  edition,
+  status,
+  generatedAt,
+  audio,
+  broadcasts,
+  articles,
+  bulletinReading = [],
+  qrSvg,
+  siteUrl,
+}) {
   const visible = sortItems(
     items.filter((item) => {
       if (item.isNew) return true;
@@ -306,7 +412,7 @@ export function renderHome({ items, editions, edition, status, generatedAt, audi
   const counts = { all: visible.length, npo: 0, nos: 0, at5: 0 };
   for (const item of visible) if (counts[item.source] !== undefined) counts[item.source] += 1;
 
-  const cards = visible.map((item) => renderCard(item, { audio: audio?.itemAudio })).join('');
+  const cards = visible.map((item) => renderCard(item, { audio: audio?.itemAudio, broadcasts, articles })).join('');
   const body = `
   ${renderStatus(status)}
   <section class="daily-head">
@@ -315,7 +421,7 @@ export function renderHome({ items, editions, edition, status, generatedAt, audi
     <p class="dek">${newCount ? `<strong>${newCount}</strong> פריטים חדשים במהדורה של היום` : 'אין פריטים חדשים במהדורה של היום — מוצגים הפריטים האחרונים'}</p>
     <p class="generated">נבנה ב־${escapeHtml(dateTimeFormatter.format(new Date(generatedAt)))}</p>
   </section>
-  ${renderAudioBar({ bulletin: audio?.bulletin, newCount })}
+  ${renderAudioBar({ bulletin: audio?.bulletin, newCount, reading: bulletinReading })}
   ${renderWhatsNew(visible)}
   <nav class="filters">${filterButtons(counts)}</nav>
   <section class="grid">
@@ -327,9 +433,9 @@ export function renderHome({ items, editions, edition, status, generatedAt, audi
   return layout({ title: `חדשות הולנד — ${dateFormatter.format(new Date(`${edition}T12:00:00Z`))}`, prefix: '', body });
 }
 
-export function renderArchive({ items, edition, editions, generatedAt }) {
+export function renderArchive({ items, edition, editions, generatedAt, articles }) {
   const sorted = sortItems(items.map((item) => ({ ...item, isNew: false })));
-  const cards = sorted.map(renderCard).join('');
+  const cards = sorted.map((item) => renderCard(item, { prefix: '../', articles })).join('');
   const body = `
   <section class="daily-head archive-head">
     <p class="eyebrow">ארכיון</p>

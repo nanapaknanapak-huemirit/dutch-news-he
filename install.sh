@@ -6,16 +6,29 @@ cd "$PROJECT_DIR"
 
 mkdir -p data/editions cache/subtitles cache/audio logs site
 
+EDGE_VERSION="$(edge-tts --version 2>/dev/null | awk '{print $2}' || true)"
+if [[ -z "$EDGE_VERSION" || "$(printf '%s\n' "7.3.0" "$EDGE_VERSION" | sort -V | head -n1)" != "7.3.0" ]]; then
+  echo "Installing or upgrading edge-tts..."
+  if command -v toolbox >/dev/null 2>&1; then
+    toolbox run -c fedora-toolbox-44 python3 -m pip install --user --upgrade 'edge-tts>=7.3.1' || true
+  elif python3 -m pip --version >/dev/null 2>&1; then
+    python3 -m pip install --user --upgrade 'edge-tts>=7.3.1' || true
+  else
+    echo "warning: edge-tts is missing. Install it with: python3 -m pip install --user 'edge-tts>=7.3.1'"
+  fi
+fi
+
 npm install --no-audit --no-fund
 node scripts/build.mjs
 
 UNIT_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
 mkdir -p "$UNIT_DIR"
-cp systemd/dutch-news-he.service systemd/dutch-news-he.timer systemd/dutch-news-he-serve.service systemd/dutch-news-he-deploy.service "$UNIT_DIR/"
+cp systemd/dutch-news-he.service systemd/dutch-news-he.timer systemd/dutch-news-he-serve.service systemd/dutch-news-he-deploy.service systemd/dutch-news-he-expire.service systemd/dutch-news-he-expire.timer "$UNIT_DIR/"
 
 systemctl --user daemon-reload
 systemctl --user enable --now dutch-news-he.timer
 systemctl --user enable --now dutch-news-he-serve.service
+systemctl --user enable --now dutch-news-he-expire.timer
 
 echo
 echo "Site: $PROJECT_DIR/site/index.html"

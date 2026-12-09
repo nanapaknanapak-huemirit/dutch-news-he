@@ -50,6 +50,9 @@ if (fs.existsSync(indexFile)) {
   if (!html.includes('lang="he"') || !html.includes('dir="rtl"')) failures.push('index.html is not RTL Hebrew');
   if (/undefined|NaN/.test(html)) warnings.push('index.html contains "undefined" or "NaN"');
   if (!html.includes('class="card"')) warnings.push('index.html has no news cards');
+  if (status?.audio?.bulletin && !html.includes('data-read-toggle')) {
+    warnings.push('index.html has no bulletin reading option');
+  }
 }
 
 if (fs.existsSync(feedFile)) {
@@ -66,6 +69,19 @@ if (status?.audio?.bulletin) {
   else if (fs.statSync(bulletin).size < 1000) failures.push('daily audio bulletin is empty');
 } else {
   warnings.push('no daily audio bulletin was generated for the current edition');
+}
+
+if (status?.audio?.engine && (status.audio.engine.google > 0 || status.audio.engine.espeak > 0)) {
+  warnings.push(
+    `audio used fallback engines: google=${status.audio.engine.google || 0} espeak=${status.audio.engine.espeak || 0}`,
+  );
+}
+
+if (status?.audio?.bulletin && status?.audio?.broadcasts === 0) {
+  const npoItems = Object.values(store?.items || {}).filter(
+    (item) => item.source === 'npo' && item.productId,
+  );
+  if (npoItems.length) warnings.push('no full broadcast audio was generated for NOS Journaal items');
 }
 
 if (fs.existsSync(qrFile)) {
@@ -88,6 +104,25 @@ if (fs.existsSync(indexFile)) {
     if (!fs.existsSync(file)) failures.push(`missing audio file referenced by index.html: ${source}`);
   }
   if (status?.audio?.items > 0 && sources.length === 0) warnings.push('index.html has no per-item audio buttons');
+
+  const articleLinks = [...html.matchAll(/href="(?:\.\/)?articles\/([^"]+)"/g)].map((match) => match[1]);
+  for (const name of articleLinks) {
+    if (!fs.existsSync(path.join(siteDir, 'articles', name))) {
+      failures.push(`missing article page referenced by index.html: ${name}`);
+    }
+  }
+}
+
+const archiveDir = path.join(siteDir, 'archive');
+if (fs.existsSync(archiveDir)) {
+  for (const name of fs.readdirSync(archiveDir).filter((file) => file.endsWith('.html'))) {
+    const html = fs.readFileSync(path.join(archiveDir, name), 'utf8');
+    for (const match of html.matchAll(/href="\.\.\/articles\/([^"]+)"/g)) {
+      if (!fs.existsSync(path.join(siteDir, 'articles', match[1]))) {
+        failures.push(`missing article page referenced by archive/${name}: ${match[1]}`);
+      }
+    }
+  }
 }
 
 if (fs.existsSync(podcastFile)) {
@@ -126,6 +161,7 @@ console.log(`new in current edition: ${status?.counts?.new ?? 'unknown'}`);
 console.log(`added in last run: ${status?.counts?.addedThisRun ?? 'unknown'}`);
 console.log(`last success: ${status?.lastSuccess || 'never'}`);
 console.log(`next run: ${status?.nextRun || 'unknown'}`);
+console.log(`full articles: ${status?.articles?.available ?? 'unknown'}`);
 
 for (const warning of warnings) console.warn(`warning: ${warning}`);
 for (const failure of failures) console.error(`failure: ${failure}`);

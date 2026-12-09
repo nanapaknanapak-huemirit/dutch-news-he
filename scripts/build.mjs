@@ -5,12 +5,13 @@ import { fetchNos } from './sources/nos.mjs';
 import { fetchAt5 } from './sources/at5.mjs';
 import { fetchNosJournaal } from './sources/nosjournaal.mjs';
 import { Translator } from './translate.mjs';
-import { renderArchive, renderArchiveIndex, renderHome, renderUpdates } from './render.mjs';
+import { renderArchive, renderArchiveIndex, renderArticlePage, renderHome, renderUpdates } from './render.mjs';
 import { renderFeed } from './feed.mjs';
 import { generateAudio } from './audio.mjs';
 import { renderPodcast } from './podcast.mjs';
 import { detectSiteUrl, renderQrSvg } from './qr.mjs';
 import { loadNotifyEnv, notifyEdition } from './notify.mjs';
+import { loadCachedArticle, prepareArticles, pruneArticleCache } from './articles.mjs';
 import {
   defaultItems,
   defaultState,
@@ -21,7 +22,7 @@ import {
   pruneSeen,
   saveJson,
 } from './lib/state.mjs';
-import { sha256 } from './lib/text.mjs';
+import { articleSlug, firstSentences, sha256, vttSpeechText } from './lib/text.mjs';
 
 const root = process.cwd();
 const dataDir = path.join(root, 'data');
@@ -109,7 +110,11 @@ function notify(title, body) {
 
 function pruneAudioCache() {
   const cutoff = Date.now() - 60 * 24 * 60 * 60 * 1000;
-  for (const dir of [path.join(cacheDir, 'tts'), path.join(cacheDir, 'audio', 'items')]) {
+  for (const dir of [
+    path.join(cacheDir, 'tts'),
+    path.join(cacheDir, 'audio', 'items'),
+    path.join(cacheDir, 'audio', 'broadcasts'),
+  ]) {
     if (!fs.existsSync(dir)) continue;
     for (const name of fs.readdirSync(dir)) {
       if (!name.endsWith('.mp3')) continue;
@@ -392,6 +397,47 @@ async function main() {
     if (item.isNew) return true;
     return (Date.parse(item.published || 0) || 0) >= Date.now() - 72 * 60 * 60 * 1000;
   });
+
+  const itemById = new Map(allItems.map((item) => [item.id, item]));
+  const preparedArticles = await prepareArticles({
+    items: visibleItems,
+    translator,
+    cacheDir,
+    log,
+  });
+  const articlePages = new Map();
+  for (const item of allItems) {
+    const article = preparedArticles.get(item.id) || loadCachedArticle(cacheDir, item);
+    if (article) articlePages.set(item.id, article);
+  }
+  status.articles = {
+    available: articlePages.size,
+    prepared: preparedArticles.size,
+  };
+
+  const broadcasts = [];
+  if (!noAudio) {
+    for (const item of visibleItems) {
+      if (item.source !== 'npo' || !item.productId) continue;
+      const vttFile = path.join(cacheDir, 'subtitles', `${item.productId}.vtt`);
+      if (!fs.existsSync(vttFile)) {
+        log('warn', `full broadcast skipped for ${item.id}: subtitle cache missing`);
+        status.warnings.push(`broadcast: missing subtitles for ${item.productId}`);
+        continue;
+      }
+      try {
+        const transcriptNl = vttSpeechText(fs.readFileSync(vttFile, 'utf8'));
+        if (!transcriptNl) throw new Error('transcript was empty');
+        log('info', `translating full broadcast ${item.productId} (${transcriptNl.length} chars)`);
+        const text = await translator.translate(transcriptNl);
+        if (!text) throw new Error('translation was empty');
+        broadcasts.push({ id: item.id, productId: item.productId, text });
+      } catch (error) {
+        log('warn', `full broadcast skipped for ${item.id}: ${error.message}`);
+        status.warnings.push(`broadcast: ${item.productId} ${error.message}`);
+      }
+    }
+  }
   const editionNewCount = editionItems.length;
   const priority = { npo: 0, nos: 1, at5: 2 };
   const bulletinPool = editionItems.length ? editionItems : visibleItems;
@@ -402,6 +448,13 @@ async function main() {
         (Date.parse(b.published || 0) || 0) - (Date.parse(a.published || 0) || 0),
     )
     .slice(0, 8);
+  const bulletinReading = bulletinItems
+    .map((item) => ({
+      title: item.titleHe || item.titleNl,
+      summary: firstSentences(item.summaryHe || item.summaryNl, 400),
+      url: item.url,
+    }))
+    .filter((entry) => entry.title && entry.summary);
 
   let audio = null;
   if (!noAudio) {
@@ -409,6 +462,7 @@ async function main() {
       audio = await generateAudio({
         items: visibleItems,
         bulletinItems,
+        broadcasts,
         edition,
         newCount: editionNewCount,
         cacheDir,
@@ -419,8 +473,13 @@ async function main() {
       });
       log(
         'info',
-        `audio ready items=${audio.itemAudio.size}/${visibleItems.length} bulletin=${audio.bulletin ? 'yes' : 'no'} google=${audio.stats.google} espeak=${audio.stats.espeak} cached=${audio.stats.cached}`,
+        `audio ready items=${audio.itemAudio.size}/${visibleItems.length} bulletin=${audio.bulletin ? 'yes' : 'no'} voice=${audio.voice} edge=${audio.stats.edge} google=${audio.stats.google} espeak=${audio.stats.espeak} cached=${audio.stats.cached}`,
       );
+      if (audio.stats.google || audio.stats.espeak) {
+        const warning = `audio used fallback engines: google=${audio.stats.google} espeak=${audio.stats.espeak}`;
+        log('warn', warning);
+        status.warnings.push(warning);
+      }
       if (audio.itemAudio.size < visibleItems.length) {
         const warning = `audio: ${visibleItems.length - audio.itemAudio.size} items without audio`;
         status.warnings.push(warning);
@@ -438,19 +497,31 @@ async function main() {
     duration: audio?.bulletin?.duration || 0,
     size: audio?.bulletin?.size || 0,
     items: audio?.itemAudio?.size || 0,
+    broadcasts: audio?.broadcastAudio?.size || 0,
+    voice: audio?.voice || null,
+    profile: audio?.profile || null,
     engine: audio?.stats || null,
   };
   status.siteUrl = siteUrl;
 
   fs.rmSync(tmpDir, { recursive: true, force: true });
   fs.mkdirSync(path.join(tmpDir, 'archive'), { recursive: true });
+  fs.mkdirSync(path.join(tmpDir, 'articles'), { recursive: true });
   fs.mkdirSync(path.join(tmpDir, 'audio', 'items'), { recursive: true });
+  fs.mkdirSync(path.join(tmpDir, 'audio', 'broadcasts'), { recursive: true });
 
   const copiedItems = new Set();
   for (const entry of audio?.itemAudio?.values() || []) {
     if (copiedItems.has(entry.name)) continue;
     fs.copyFileSync(entry.file, path.join(tmpDir, 'audio', 'items', entry.name));
     copiedItems.add(entry.name);
+  }
+
+  const copiedBroadcasts = new Set();
+  for (const entry of audio?.broadcastAudio?.values() || []) {
+    if (copiedBroadcasts.has(entry.name)) continue;
+    fs.copyFileSync(entry.file, path.join(tmpDir, 'audio', 'broadcasts', entry.name));
+    copiedBroadcasts.add(entry.name);
   }
 
   for (const editionName of editions) {
@@ -516,7 +587,19 @@ async function main() {
   const renderedStatus = { ...status, lastSuccess: nowIso };
   fs.writeFileSync(
     path.join(tmpDir, 'index.html'),
-    renderHome({ items: allItems, editions, edition, status: renderedStatus, generatedAt: nowIso, audio, qrSvg, siteUrl }),
+    renderHome({
+      items: allItems,
+      editions,
+      edition,
+      status: renderedStatus,
+      generatedAt: nowIso,
+      audio,
+      broadcasts: audio?.broadcastAudio,
+      articles: articlePages,
+      bulletinReading,
+      qrSvg,
+      siteUrl,
+    }),
     'utf8',
   );
   fs.writeFileSync(
@@ -547,12 +630,28 @@ async function main() {
         edition: archiveEdition,
         editions,
         generatedAt: data.generatedAt || nowIso,
+        articles: articlePages,
       }),
       'utf8',
     );
   }
 
   fs.copyFileSync(styleFile, path.join(tmpDir, 'style.css'));
+
+  for (const [itemId, article] of articlePages) {
+    const item = itemById.get(itemId);
+    if (!item) continue;
+    fs.writeFileSync(
+      path.join(tmpDir, 'articles', `${articleSlug(item.id)}.html`),
+      renderArticlePage({
+        item,
+        article,
+        audio: audio?.itemAudio?.get(itemId) || null,
+        prefix: '../',
+      }),
+      'utf8',
+    );
+  }
 
   fs.rmSync(oldDir, { recursive: true, force: true });
   if (fs.existsSync(siteDir)) fs.renameSync(siteDir, oldDir);
@@ -568,6 +667,7 @@ async function main() {
   saveJson(statusFile, status);
   saveJson(runsFile, { version: 1, runs });
   pruneAudioCache();
+  pruneArticleCache(cacheDir, Date.now() - 45 * 24 * 60 * 60 * 1000);
   translator.save();
 
   log(

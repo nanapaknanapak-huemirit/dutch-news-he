@@ -12,5 +12,5 @@ ExecStart=/usr/bin/env node %h/dutch-news-he/scripts/build.mjs
 Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
 EnvironmentFile=-%h/.config/dutch-news-he/notify.env
 Nice=10
-TimeoutStartSec=30min
+TimeoutStartSec=60min
 SyslogIdentifier=dutch-news-he

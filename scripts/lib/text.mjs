@@ -2,6 +2,8 @@ import { createHash } from 'node:crypto';
 
 export const sha256 = (value) => createHash('sha256').update(String(value)).digest('hex');
 
+export const articleSlug = (value) => sha256(value).slice(0, 16);
+
 export const normalizeSpace = (value) => String(value ?? '').replace(/\s+/g, ' ').trim();
 
 export function truncateAtWord(value, max) {
@@ -144,6 +146,22 @@ function cleanVttText(value) {
 
 export function vttToText(vtt) {
   return cleanVttText(parseVttCues(vtt).map((cue) => cue.text).join(' '));
+}
+
+function isSpeechCue(text) {
+  const value = normalizeSpace(text);
+  if (!value) return false;
+  if (/^[\[(（].*[\])）]$/.test(value)) return false;
+  if (/^(muziek|applaus|gelach|stilte|onverstaanbaar|zucht|hoest)$/i.test(value)) return false;
+  return true;
+}
+
+export function vttSpeechText(vtt) {
+  const text = parseVttCues(vtt)
+    .map((cue) => cue.text)
+    .filter(isSpeechCue)
+    .join(' ');
+  return cleanVttText(text);
 }
 
 export function vttHeadlineText(vtt, maxSeconds = 120, maxChars = 1100) {

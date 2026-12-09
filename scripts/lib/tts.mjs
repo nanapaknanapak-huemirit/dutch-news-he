@@ -8,14 +8,40 @@ const GOOGLE_TTS = 'https://translate.google.com/translate_tts';
 const USER_AGENT =
   'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 
-export function splitForSpeech(value, maxChars = 170) {
-  const clean = normalizeSpace(
+const EDGE_BIN = process.env.DUTCH_NEWS_EDGE_BIN || 'edge-tts';
+const EDGE_MIN_VERSION = '7.3.0';
+const EDGE_MAX_CHARS = 1200;
+const GOOGLE_MAX_CHARS = 170;
+const PROFILE_VERSION = 'he-neural-1';
+
+export const EDGE_VOICE = process.env.DUTCH_NEWS_VOICE || 'he-IL-HilaNeural';
+export const EDGE_RATE = process.env.DUTCH_NEWS_RATE || '-4%';
+export const EDGE_PITCH = process.env.DUTCH_NEWS_PITCH || '+0Hz';
+export const EDGE_VOLUME = process.env.DUTCH_NEWS_VOLUME || '+0%';
+
+export function speechProfile() {
+  return `${PROFILE_VERSION}|${EDGE_VOICE}|${EDGE_RATE}|${EDGE_PITCH}|${EDGE_VOLUME}`;
+}
+
+export function prepareForSpeech(value) {
+  return normalizeSpace(
     String(value ?? '')
       .replace(/https?:\/\/\S+/gi, ' ')
       .replace(/…/g, '.')
       .replace(/[·•]/g, ',')
-      .replace(/[–—]/g, '-'),
+      .replace(/[–—]/g, '-')
+      .replace(/[“”„]/g, '"')
+      .replace(/[‘’]/g, "'")
+      .replace(/(\d)\s*-\s*(\d)/g, '$1 עד $2')
+      .replace(/(\d)\s*%/g, '$1 אחוז')
+      .replace(/\s+([.,!?;:])/g, '$1')
+      .replace(/([.,!?;:])\1+/g, '$1')
+      .replace(/\s+/g, ' '),
   );
+}
+
+export function splitForSpeech(value, maxChars = GOOGLE_MAX_CHARS) {
+  const clean = prepareForSpeech(value);
   if (!clean) return [];
   if (clean.length <= maxChars) return [clean];
 
@@ -48,6 +74,23 @@ export function splitForSpeech(value, maxChars = 170) {
   return chunks.filter(Boolean);
 }
 
+function edgeVersion() {
+  const result = spawnSync(EDGE_BIN, ['--version'], { timeout: 15000, encoding: 'utf8' });
+  if (result.error || result.status !== 0) return null;
+  const match = String(result.stdout || '').match(/(\d+\.\d+\.\d+)/);
+  return match ? match[1] : null;
+}
+
+function versionAtLeast(version, minimum) {
+  const current = version.split('.').map((part) => Number(part) || 0);
+  const required = minimum.split('.').map((part) => Number(part) || 0);
+  for (let index = 0; index < required.length; index += 1) {
+    if ((current[index] || 0) > (required[index] || 0)) return true;
+    if ((current[index] || 0) < (required[index] || 0)) return false;
+  }
+  return true;
+}
+
 function ffmpegConvert(wavFile, mp3File) {
   const result = spawnSync(
     'ffmpeg',
@@ -64,40 +107,111 @@ export class SpeechEngine {
     this.cacheDir = options.cacheDir;
     this.delayMs = options.delayMs ?? 250;
     this.log = options.log ?? (() => {});
-    this.stats = { google: 0, espeak: 0, cached: 0, failed: 0 };
+    this.stats = { edge: 0, google: 0, espeak: 0, cached: 0, failed: 0 };
+    this.edgeState = null;
     fs.mkdirSync(this.cacheDir, { recursive: true });
   }
 
+  edgeReady() {
+    if (this.edgeState !== null) return this.edgeState;
+    const version = edgeVersion();
+    if (!version) {
+      this.log('warn', 'edge-tts is not installed; using Google TTS');
+      this.edgeState = false;
+      return false;
+    }
+    if (!versionAtLeast(version, EDGE_MIN_VERSION)) {
+      this.log('warn', `edge-tts ${version} is too old (need ${EDGE_MIN_VERSION}+); using Google TTS`);
+      this.edgeState = false;
+      return false;
+    }
+    this.edgeState = true;
+    return true;
+  }
+
+  cacheFile(engine, text) {
+    return path.join(this.cacheDir, `${sha256(`${speechProfile()}|${engine}|${text}`)}.mp3`);
+  }
+
   async synthesiseText(text, onProgress) {
-    const chunks = splitForSpeech(text);
+    if (this.edgeReady()) {
+      try {
+        return await this.synthesiseWith('edge', text, EDGE_MAX_CHARS, onProgress);
+      } catch (error) {
+        this.stats.failed += 1;
+        this.log('warn', `Edge TTS failed, using Google TTS: ${error.message}`);
+        this.edgeState = false;
+      }
+    }
+    return this.synthesiseWith('google', text, GOOGLE_MAX_CHARS, onProgress);
+  }
+
+  async synthesiseWith(engine, text, maxChars, onProgress) {
+    const chunks = splitForSpeech(text, maxChars);
     const files = [];
     for (let index = 0; index < chunks.length; index += 1) {
-      const file = await this.synthesiseChunk(chunks[index]);
+      const file = await this.synthesiseChunk(engine, chunks[index]);
       files.push(file);
       if (onProgress) onProgress(index + 1, chunks.length);
     }
     return { files, chunks };
   }
 
-  async synthesiseChunk(text) {
+  async synthesiseChunk(engine, text) {
     const clean = normalizeSpace(text);
     if (!clean) throw new Error('empty speech chunk');
-    const file = path.join(this.cacheDir, `${sha256(clean)}.mp3`);
+    const file = this.cacheFile(engine, clean);
     if (fs.existsSync(file) && fs.statSync(file).size > 500) {
       this.stats.cached += 1;
       return file;
     }
 
-    try {
-      await this.googleChunk(clean, file);
-      this.stats.google += 1;
-    } catch (error) {
-      this.log('warn', `Google TTS failed, using espeak: ${error.message}`);
-      this.espeakChunk(clean, file);
-      this.stats.espeak += 1;
+    if (engine === 'edge') {
+      await this.edgeChunk(clean, file);
+      this.stats.edge += 1;
+    } else {
+      try {
+        await this.googleChunk(clean, file);
+        this.stats.google += 1;
+      } catch (error) {
+        this.log('warn', `Google TTS failed, using espeak: ${error.message}`);
+        this.espeakChunk(clean, file);
+        this.stats.espeak += 1;
+      }
     }
     await sleep(this.delayMs);
     return file;
+  }
+
+  async edgeChunk(text, file) {
+    const temporary = `${file}.${process.pid}.tmp.mp3`;
+    let lastError;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      fs.rmSync(temporary, { force: true });
+      const result = spawnSync(
+        EDGE_BIN,
+        [
+          '--voice',
+          EDGE_VOICE,
+          `--rate=${EDGE_RATE}`,
+          `--pitch=${EDGE_PITCH}`,
+          `--volume=${EDGE_VOLUME}`,
+          '--text',
+          text,
+          '--write-media',
+          temporary,
+        ],
+        { timeout: 90000, encoding: 'utf8' },
+      );
+      if (!result.error && result.status === 0 && fs.existsSync(temporary) && fs.statSync(temporary).size > 500) {
+        fs.renameSync(temporary, file);
+        return;
+      }
+      lastError = result.error || new Error(String(result.stderr || '').trim() || `edge-tts exited ${result.status}`);
+      fs.rmSync(temporary, { force: true });
+      if (attempt < 2) await sleep(1200 * (attempt + 1));
+    }
+    throw new Error(`edge-tts failed: ${String(lastError?.message || '').slice(0, 200)}`);
   }
 
   async googleChunk(text, file) {
