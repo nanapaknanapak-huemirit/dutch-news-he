@@ -23,12 +23,19 @@ node scripts/build.mjs
 
 UNIT_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
 mkdir -p "$UNIT_DIR"
-cp systemd/dutch-news-he.service systemd/dutch-news-he.timer systemd/dutch-news-he-serve.service systemd/dutch-news-he-deploy.service systemd/dutch-news-he-expire.service systemd/dutch-news-he-expire.timer "$UNIT_DIR/"
+cp systemd/dutch-news-he.service systemd/dutch-news-he.timer systemd/dutch-news-he-serve.service systemd/dutch-news-he-deploy.service "$UNIT_DIR/"
+
+systemctl --user disable --now dutch-news-he-retry.timer 2>/dev/null || true
+rm -f "$UNIT_DIR/dutch-news-he-retry.timer"
+
+if [ -e "$UNIT_DIR/dutch-news-he-expire.timer" ] || [ -e "$UNIT_DIR/dutch-news-he-expire.service" ]; then
+  systemctl --user disable --now dutch-news-he-expire.timer 2>/dev/null || true
+  rm -f "$UNIT_DIR/dutch-news-he-expire.timer" "$UNIT_DIR/dutch-news-he-expire.service"
+fi
 
 systemctl --user daemon-reload
 systemctl --user enable --now dutch-news-he.timer
 systemctl --user enable --now dutch-news-he-serve.service
-systemctl --user enable --now dutch-news-he-expire.timer
 
 echo
 echo "Site: $PROJECT_DIR/site/index.html"

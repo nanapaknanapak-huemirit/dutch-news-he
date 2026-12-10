@@ -238,7 +238,7 @@ function layout({ title, prefix, body, archiveMode = false }) {
   <div class="wrap header-inner">
     <a class="brand" href="${prefix}index.html">
       <span class="brand-mark">NL</span>
-      <span class="brand-text"><strong>חדשות הולנד</strong><small>בעברית, כל בוקר</small></span>
+      <span class="brand-text"><strong>חדשות הולנד</strong><small>בעברית, כל יום</small></span>
     </a>
     <div class="header-date">${escapeHtml(dateFormatter.format(new Date()))}</div>
   </div>

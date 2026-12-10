@@ -1,6 +1,0 @@
-[Unit]
-Description=Disable the Dutch news Hebrew daily timer after 30 days
-
-[Service]
-Type=oneshot
-ExecStart=/usr/bin/systemctl --user disable --now dutch-news-he.timer

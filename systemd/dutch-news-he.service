@@ -2,15 +2,14 @@
 Description=Daily Dutch news edition in Hebrew
 After=network-online.target
 Wants=network-online.target
-OnSuccess=dutch-news-he-deploy.service
 
 [Service]
 Type=oneshot
 WorkingDirectory=%h/dutch-news-he
 Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart=/usr/bin/env node %h/dutch-news-he/scripts/build.mjs
+ExecStart=/usr/bin/env bash %h/dutch-news-he/scripts/update.sh
 Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
 EnvironmentFile=-%h/.config/dutch-news-he/notify.env
 Nice=10
-TimeoutStartSec=60min
+TimeoutStartSec=120min
 SyslogIdentifier=dutch-news-he

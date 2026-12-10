@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const TIME_ZONE = 'Europe/Amsterdam';
-export const EDITION_HOUR = 7;
+export const EDITION_HOUR = 12;
 
 export function defaultState() {
   return {

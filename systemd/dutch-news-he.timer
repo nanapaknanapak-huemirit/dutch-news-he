@@ -1,11 +1,13 @@
 [Unit]
-Description=Generate the Dutch news Hebrew edition every morning
+Description=Generate the Dutch news Hebrew edition every day at noon
 
 [Timer]
-OnCalendar=*-*-* 07:00:00 Europe/Amsterdam
-OnStartupSec=5min
+OnCalendar=*-*-* 12:00:00 Europe/Amsterdam
+OnCalendar=*-*-* 14:00:00 Europe/Amsterdam
+OnCalendar=*-*-* 17:00:00 Europe/Amsterdam
+OnCalendar=*-*-* 20:00:00 Europe/Amsterdam
 Persistent=true
-RandomizedDelaySec=5m
+RandomizedDelaySec=2m
 AccuracySec=1m
 
 [Install]

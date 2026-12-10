@@ -62,3 +62,12 @@ GIT_SSH_COMMAND="ssh -i '$PAGES_KEY' -o IdentitiesOnly=yes -o BatchMode=yes -o S
   git -C "$TMP_DIR" push --force origin "$PAGES_BRANCH"
 
 echo "Deployed $PAGES_URL to $PAGES_BRANCH"
+
+STATUS_FILE="$REPO_DIR/data/status.json"
+if [ -f "$STATUS_FILE" ]; then
+  EDITION="$(sed -n 's/.*"edition": *"\([^"]*\)".*/\1/p' "$STATUS_FILE" | head -n 1)"
+  if [ -n "$EDITION" ]; then
+    printf '{"edition":"%s","deployedAt":"%s"}\n' "$EDITION" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+      > "$REPO_DIR/data/deploy.json"
+  fi
+fi

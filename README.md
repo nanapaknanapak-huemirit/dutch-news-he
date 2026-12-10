@@ -87,13 +87,11 @@ The daily service loads that file through `EnvironmentFile=`. The push is sent o
 
 ## Daily schedule
 
-`dutch-news-he.timer` runs every day at 07:00 Europe/Amsterdam with a randomized delay of up to five minutes and `Persistent=true` so a missed run is caught up after login. `OnStartupSec=5min` adds a boot/login safety net: if the 07:00 run was missed (for example when the host was off), a build starts about five minutes after the user systemd manager starts instead of waiting for the next day. The build service has a 60-minute timeout to accommodate the first audio build. After a successful build, `dutch-news-he-deploy.service` force-pushes `site/` to the `gh-pages` branch, which GitHub Pages serves.
+`dutch-news-he.timer` runs at 12:00 and retries at 14:00, 17:00 and 20:00 Europe/Amsterdam with a small randomized delay and `Persistent=true`, so a missed run is caught up after the host boots or wakes. The service starts `scripts/update.sh`, which waits for real network connectivity before building (important after a resume from suspend, when Wi-Fi may not be back yet), skips the run if today's edition is already published, and retries a failed build. The later slots reuse the same freshness guard, so they only do work when the noon run failed or was missed.
 
-### 30-day limit
+There is no end date: updates continue every day for as long as the host is on. The build service has a 120-minute timeout to accommodate the network wait, the retries and the first audio build. After a successful build, `scripts/update.sh` runs `scripts/deploy-pages.sh` inside the toolbox, which force-pushes `site/` to the `gh-pages` branch that GitHub Pages serves. The separate `dutch-news-he-deploy.service` remains available for manual deploys.
 
-This installation is set to update automatically for 30 days only. Editions run daily from 2026-12-10 through 2027-01-08, then `dutch-news-he-expire.timer` fires once at 2027-01-09 00:00 Europe/Amsterdam and runs `dutch-news-he-expire.service`, which disables `dutch-news-he.timer`. The local server (`dutch-news-he-serve.service`) keeps running.
-
-To extend the window, edit the date in `systemd/dutch-news-he-expire.timer` (or `systemctl --user edit dutch-news-he-expire.timer`), then `systemctl --user daemon-reload` and `systemctl --user restart dutch-news-he-expire.timer`. To remove the limit entirely, `systemctl --user disable --now dutch-news-he-expire.timer`.
+The host must be powered on for a run to happen. If it is off for an entire day, that day is skipped and the next boot catches up the latest edition. To guarantee a noon run with the lid closed, add a system-level RTC wake (`rtcwake`).
 
 Check the schedule, server, and deploy:
 
