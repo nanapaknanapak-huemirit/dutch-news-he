@@ -254,6 +254,7 @@ ${body}
       <a href="${prefix}archive/index.html">ארכיון</a>
       <a href="${prefix}podcast.xml">פודקאסט</a>
       <a href="${prefix}feed.xml">RSS</a>
+      <a href="https://github.com/nanapaknanapak-huemirit/dutch-news-he" target="_blank" rel="noopener">GitHub</a>
       ${archiveMode ? `<a href="${prefix}index.html">המהדורה היומית</a>` : ''}
     </nav>
   </div>
