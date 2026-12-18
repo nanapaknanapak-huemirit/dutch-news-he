@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>עם מגפון, שירה רועמת וכמה לפידים, אוהדי חטאפה פוסעים לתחנה המרכזית — חדשות הולנד</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="חדשות הולנד" href="../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="פודקאסט חדשות הולנד" href="../podcast.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">NL</span>
+      <span class="brand-text"><strong>חדשות הולנד</strong><small>בעברית, כל יום</small></span>
+    </a>
+    <div class="header-date">יום שישי, 18 בדצמבר 2026</div>
+  </div>
+</header>
+<main class="wrap">
+
+  <nav class="article-nav">
+    <a href="../index.html">← המהדורה היומית</a>
+    <a href="../archive/2026-12-18.html">המהדורה המלאה</a>
+  </nav>
+  <article class="article-page" data-source="at5">
+    <header class="article-head">
+      <div class="card-meta">
+        <span class="src src-at5">AT5</span>
+        <time datetime="2026-12-17T19:38:39.000Z">אתמול, 20:38</time>
+      </div>
+      <h1>עם מגפון, שירה רועמת וכמה לפידים, אוהדי חטאפה פוסעים לתחנה המרכזית</h1>
+      <p class="original article-original" lang="nl" dir="ltr">Met megafoon, luid gezang en wat fakkels trekken Getafe-fans naar Centraal Station</p>
+      <div class="article-actions">
+        <button class="listen" type="button" data-audio="../audio/items/15b375c89ba3919c844f4ade19dd446c6714abcb4c95f17f11c556bfb4a4db95.mp3" aria-pressed="false" aria-label="האזן לכתבה: עם מגפון, שירה רועמת וכמה לפידים, אוהדי חטאפה פוסעים לתחנה המרכזית"><span class="listen-icon" data-icon aria-hidden="true">▶</span><span data-label>האזן</span></button>
+        <a class="source-link" href="https://www.at5.nl/artikelen/241729/met-megafoon-luid-gezang-en-wat-fakkels-trekken-getafe-fans-naar-centraal-station" target="_blank" rel="noopener noreferrer">למקור ההולנדי ↗</a>
+      </div>
+    </header>
+    <div class="article-body">
+      <p>מאות אוהדים של חטאפה צעדו הערב בליווי יחידת המשטרה הניידת מהגשר לתחנה המרכזית. מה שמכונה &quot;הליכת האוהדים&quot; הוא טקס רגיל בעת ביקור מועדוני כדורגל אירופיים. קודם לכן בצהריים האוהדים כבר התקבצו לצילום עם בעל המועדון. הוא סידר הרבה כרטיסים למשחק הערב נגד אייאקס. קצת אחרי השעה 19:00 הם התחילו לצעוד יחד. אחד התומכים צעד בקדימה ודיבר אליהם במגהפון. גם מדי פעם הופיעו לפידים והושלך זיקוקין אור קל מספר פעמים. הצעדה עברה ללא בעיות. לאחר מכן האוהדים, גם בליווי משטרתי, עזבו ברכבת התחתית לאצטדיון יוהאן קרויף. שם המשחק נגד אייאקס יתחיל בשעה 21:00. עבור חטאפה יש הרבה על הפרק: בניצחון, המועדון הספרדי מודח מליגת הכנסים.</p>
+    </div>
+    <p class="article-note">תרגום עברי של הכתבה מ־AT5. <a href="https://www.at5.nl/artikelen/241729/met-megafoon-luid-gezang-en-wat-fakkels-trekken-getafe-fans-naar-centraal-station" target="_blank" rel="noopener noreferrer">הכתבה המקורית</a></p>
+  </article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>נבנה אוטומטית מהמקורות: NOS · NPO · AT5</p>
+    <nav>
+      <a href="../updates.html">עדכונים</a>
+      <a href="../archive/index.html">ארכיון</a>
+      <a href="../podcast.xml">פודקאסט</a>
+      <a href="../feed.xml">RSS</a>
+      <a href="https://github.com/nanapaknanapak-huemirit/dutch-news-he" target="_blank" rel="noopener">GitHub</a>
+      
+    </nav>
+  </div>
+</footer>
+<audio id="item-player" preload="none"></audio>
+<script>
+(() => {
+  const filterButtons = document.querySelectorAll('[data-filter]');
+  const filterCards = document.querySelectorAll('[data-source]');
+  filterButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      filterButtons.forEach((other) => other.classList.toggle('active', other === button));
+      filterCards.forEach((card) => { card.hidden = filter !== 'all' && card.dataset.source !== filter; });
+    });
+  });
+
+  const readToggle = document.querySelector('[data-read-toggle]');
+  const readingPanel = document.getElementById('bulletin-reading');
+  if (readToggle && readingPanel) {
+    readToggle.addEventListener('click', () => {
+      const expanded = readToggle.getAttribute('aria-expanded') === 'true';
+      readToggle.setAttribute('aria-expanded', String(!expanded));
+      readingPanel.hidden = expanded;
+      const label = readToggle.querySelector('[data-read-label]');
+      if (label) label.textContent = expanded ? 'קריאה' : 'סגירה';
+    });
+  }
+
+  const itemPlayer = document.getElementById('item-player');
+  const bulletin = document.getElementById('bulletin-player');
+  const allAudioButtons = [...document.querySelectorAll('[data-audio]')];
+  const listenButtons = allAudioButtons.filter((button) => !button.hasAttribute('data-standalone'));
+  let current = null;
+
+  const setState = (button, playing) => {
+    button.classList.toggle('playing', playing);
+    button.setAttribute('aria-pressed', String(playing));
+    const icon = button.querySelector('[data-icon]');
+    const label = button.querySelector('[data-label]');
+    const idleLabel = button.dataset.labelIdle || 'האזן';
+    const playingLabel = button.dataset.labelPlaying || 'עצור';
+    if (icon) icon.textContent = playing ? '❚❚' : '▶';
+    if (label) label.textContent = playing ? playingLabel : idleLabel;
+  };
+
+  const playButton = (button) => {
+    if (!itemPlayer) return;
+    if (current === button && !itemPlayer.paused) {
+      itemPlayer.pause();
+      return;
+    }
+    if (current && current !== button) setState(current, false);
+    if (bulletin) bulletin.pause();
+    current = button;
+    itemPlayer.src = button.dataset.audio;
+    itemPlayer.play().catch(() => setState(button, false));
+  };
+
+  allAudioButtons.forEach((button) => button.addEventListener('click', () => playButton(button)));
+
+  itemPlayer?.addEventListener('play', () => { if (current) setState(current, true); });
+  itemPlayer?.addEventListener('pause', () => { if (current) setState(current, false); });
+  itemPlayer?.addEventListener('ended', () => {
+    const finished = current;
+    if (finished) setState(finished, false);
+    if (!finished || finished.hasAttribute('data-standalone')) {
+      current = null;
+      return;
+    }
+    const visible = listenButtons.filter((button) => !button.closest('[hidden]'));
+    const index = visible.indexOf(finished);
+    const next = visible[index + 1];
+    if (next) playButton(next);
+  });
+
+  bulletin?.addEventListener('play', () => {
+    itemPlayer?.pause();
+    if (current) setState(current, false);
+    current = null;
+  });
+
+  document.querySelector('[data-play-all]')?.addEventListener('click', () => {
+    const visible = listenButtons.filter((button) => !button.closest('[hidden]'));
+    if (visible.length) playButton(visible[0]);
+  });
+})();
+</script>
+</body>
+</html>
