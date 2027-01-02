@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>פיצוץ זיקוקים גדול בצומת ניו-ווסט, מכונית עולה באש וממשיכה בנסיעה — חדשות הולנד</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/atom+xml" title="חדשות הולנד" href="../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="פודקאסט חדשות הולנד" href="../podcast.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">NL</span>
+      <span class="brand-text"><strong>חדשות הולנד</strong><small>בעברית, כל יום</small></span>
+    </a>
+    <div class="header-date">יום שבת, 2 בינואר 2027</div>
+  </div>
+</header>
+<main class="wrap">
+
+  <nav class="article-nav">
+    <a href="../index.html">← המהדורה היומית</a>
+    <a href="../archive/2027-01-02.html">המהדורה המלאה</a>
+  </nav>
+  <article class="article-page" data-source="at5">
+    <header class="article-head">
+      <div class="card-meta">
+        <span class="src src-at5">AT5</span>
+        <time datetime="2027-01-01T19:14:00.000Z">אתמול, 20:14</time>
+      </div>
+      <h1>פיצוץ זיקוקים גדול בצומת ניו-ווסט, מכונית עולה באש וממשיכה בנסיעה</h1>
+      <p class="original article-original" lang="nl" dir="ltr">Grote vuurwerkexplosie op kruispunt Nieuw-West, auto vat vlam en rijdt door</p>
+      <div class="article-actions">
+        <button class="listen" type="button" data-audio="../audio/items/2c8183b9e2dd8195b1edb423403889dae2933b958c2181bd950de1402117d1ce.mp3" aria-pressed="false" aria-label="האזן לכתבה: פיצוץ זיקוקים גדול בצומת ניו-ווסט, מכונית עולה באש וממשיכה בנסיעה"><span class="listen-icon" data-icon aria-hidden="true">▶</span><span data-label>האזן</span></button>
+        <a class="source-link" href="https://www.at5.nl/artikelen/241947/grote-vuurwerkexplosie-op-kruispunt-nieuw-west-auto-vat-vlam-en-rijdt-door" target="_blank" rel="noopener noreferrer">למקור ההולנדי ↗</a>
+      </div>
+    </header>
+    <div class="article-body">
+      <p>היה פיצוץ זיקוקים גדול בצומת של Burgemeester van Leeuwenlaan ו-Burgemeester Roëllstraat בניו-ווסט אמש. מכונית עלתה באש והמשיכה בנסיעה. לא ידוע אם דיירים נפצעו או אם בוצעו מעצרים. לטענת תושבים מקומיים, הפיצוץ אירע בסביבות השעה 01:30 לפנות בוקר, מיד אחרי ערב ראש השנה. בזמן הפיצוץ נסעו מכוניות בצומת ובסביבתה. קטעי וידאו מראים שאחת המכוניות הללו עולה באש, אבל אז ממשיכה בנסיעה. רגע לפני הפיצוץ בניו-ווסט, בשעה 01:00, פצצת זיקוקים התפוצצה גם בכיכר בכיכר ווטרלנדפליין בנורד. הכיכר עלתה אז באש. בולט כי במשטרה התקבלו בעבר אותות שצעירים מהשכונה מתכננים לפוצץ את הכיכר. דובר המשטרה לא ידע עדיין לומר דבר אם כך היה גם בפיצוץ בניו-ווסט.</p>
+    </div>
+    <p class="article-note">תרגום עברי של הכתבה מ־AT5. <a href="https://www.at5.nl/artikelen/241947/grote-vuurwerkexplosie-op-kruispunt-nieuw-west-auto-vat-vlam-en-rijdt-door" target="_blank" rel="noopener noreferrer">הכתבה המקורית</a></p>
+  </article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>נבנה אוטומטית מהמקורות: NOS · NPO · AT5</p>
+    <nav>
+      <a href="../updates.html">עדכונים</a>
+      <a href="../archive/index.html">ארכיון</a>
+      <a href="../podcast.xml">פודקאסט</a>
+      <a href="../feed.xml">RSS</a>
+      <a href="https://github.com/nanapaknanapak-huemirit/dutch-news-he" target="_blank" rel="noopener">GitHub</a>
+      
+    </nav>
+  </div>
+</footer>
+<audio id="item-player" preload="none"></audio>
+<script>
+(() => {
+  const filterButtons = document.querySelectorAll('[data-filter]');
+  const filterCards = document.querySelectorAll('[data-source]');
+  filterButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      filterButtons.forEach((other) => other.classList.toggle('active', other === button));
+      filterCards.forEach((card) => { card.hidden = filter !== 'all' && card.dataset.source !== filter; });
+    });
+  });
+
+  const readToggle = document.querySelector('[data-read-toggle]');
+  const readingPanel = document.getElementById('bulletin-reading');
+  if (readToggle && readingPanel) {
+    readToggle.addEventListener('click', () => {
+      const expanded = readToggle.getAttribute('aria-expanded') === 'true';
+      readToggle.setAttribute('aria-expanded', String(!expanded));
+      readingPanel.hidden = expanded;
+      const label = readToggle.querySelector('[data-read-label]');
+      if (label) label.textContent = expanded ? 'קריאה' : 'סגירה';
+    });
+  }
+
+  const itemPlayer = document.getElementById('item-player');
+  const bulletin = document.getElementById('bulletin-player');
+  const allAudioButtons = [...document.querySelectorAll('[data-audio]')];
+  const listenButtons = allAudioButtons.filter((button) => !button.hasAttribute('data-standalone'));
+  let current = null;
+
+  const setState = (button, playing) => {
+    button.classList.toggle('playing', playing);
+    button.setAttribute('aria-pressed', String(playing));
+    const icon = button.querySelector('[data-icon]');
+    const label = button.querySelector('[data-label]');
+    const idleLabel = button.dataset.labelIdle || 'האזן';
+    const playingLabel = button.dataset.labelPlaying || 'עצור';
+    if (icon) icon.textContent = playing ? '❚❚' : '▶';
+    if (label) label.textContent = playing ? playingLabel : idleLabel;
+  };
+
+  const playButton = (button) => {
+    if (!itemPlayer) return;
+    if (current === button && !itemPlayer.paused) {
+      itemPlayer.pause();
+      return;
+    }
+    if (current && current !== button) setState(current, false);
+    if (bulletin) bulletin.pause();
+    current = button;
+    itemPlayer.src = button.dataset.audio;
+    itemPlayer.play().catch(() => setState(button, false));
+  };
+
+  allAudioButtons.forEach((button) => button.addEventListener('click', () => playButton(button)));
+
+  itemPlayer?.addEventListener('play', () => { if (current) setState(current, true); });
+  itemPlayer?.addEventListener('pause', () => { if (current) setState(current, false); });
+  itemPlayer?.addEventListener('ended', () => {
+    const finished = current;
+    if (finished) setState(finished, false);
+    if (!finished || finished.hasAttribute('data-standalone')) {
+      current = null;
+      return;
+    }
+    const visible = listenButtons.filter((button) => !button.closest('[hidden]'));
+    const index = visible.indexOf(finished);
+    const next = visible[index + 1];
+    if (next) playButton(next);
+  });
+
+  bulletin?.addEventListener('play', () => {
+    itemPlayer?.pause();
+    if (current) setState(current, false);
+    current = null;
+  });
+
+  document.querySelector('[data-play-all]')?.addEventListener('click', () => {
+    const visible = listenButtons.filter((button) => !button.closest('[hidden]'));
+    if (visible.length) playButton(visible[0]);
+  });
+})();
+</script>
+</body>
+</html>
